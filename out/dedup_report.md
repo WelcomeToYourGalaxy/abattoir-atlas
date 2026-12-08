@@ -1,11 +1,11 @@
 # Deduplication report
 
-Generated 2026-12-07
+Generated 2026-12-08
 
-- Input rows: **205,052**
-- Facilities after clustering: **186,597**
-- Rows absorbed into a multi-source facility: **18,455**
-- Flagged for review, not merged: **49,582 pairs**
+- Input rows: **205,053**
+- Facilities after clustering: **186,607**
+- Rows absorbed into a multi-source facility: **18,446**
+- Flagged for review, not merged: **49,581 pairs**
 
 ## Rows per source
 
@@ -16,7 +16,7 @@ Generated 2026-12-07
 - Non-EU (EU-approved): 15,390
 - Trase: 15,119
 - USDA FSIS: 7,259
-- Brazil SIF: 3,139
+- Brazil SIF: 3,140
 - OpenStreetMap: 2,717
 - NZ MPI: 1,641
 - Canada CFIA: 952
@@ -26,12 +26,12 @@ Generated 2026-12-07
 
 - `addr`: 3,529 clusters
 - `geo`: 3,515 clusters
-- `id`: 3,131 clusters
+- `id`: 3,122 clusters
 
 ## Cluster sizes
 
-- 1 source record: 176,696 facilities
-- 2 source records: 8,879 facilities
+- 1 source record: 176,715 facilities
+- 2 source records: 8,870 facilities
 - 3 source records: 691 facilities
 - 4 source records: 177 facilities
 - 5 source records: 76 facilities
