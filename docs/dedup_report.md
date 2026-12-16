@@ -1,11 +1,11 @@
 # Deduplication report
 
-Generated 2026-12-15
+Generated 2026-12-16
 
 - Input rows: **205,053**
-- Facilities after clustering: **186,607**
-- Rows absorbed into a multi-source facility: **18,446**
-- Flagged for review, not merged: **49,581 pairs**
+- Facilities after clustering: **186,604**
+- Rows absorbed into a multi-source facility: **18,449**
+- Flagged for review, not merged: **49,585 pairs**
 
 ## Rows per source
 
@@ -24,15 +24,15 @@ Generated 2026-12-15
 
 ## What joined the merges
 
-- `addr`: 3,529 clusters
-- `geo`: 3,515 clusters
+- `addr`: 3,561 clusters
+- `geo`: 3,479 clusters
 - `id`: 3,122 clusters
 
 ## Cluster sizes
 
-- 1 source record: 176,715 facilities
-- 2 source records: 8,870 facilities
-- 3 source records: 691 facilities
+- 1 source record: 176,710 facilities
+- 2 source records: 8,871 facilities
+- 3 source records: 692 facilities
 - 4 source records: 177 facilities
 - 5 source records: 76 facilities
 - 6 source records: 19 facilities
