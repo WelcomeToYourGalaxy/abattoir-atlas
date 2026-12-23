@@ -1,6 +1,6 @@
 # Deduplication report
 
-Generated 2026-12-22
+Generated 2026-12-23
 
 - Input rows: **205,051**
 - Facilities after clustering: **186,605**
