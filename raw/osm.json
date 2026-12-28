@@ -2,9 +2,10 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-05-31T22:37:44Z",
+    "timestamp_osm_base": "2026-12-28T16:42:21Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
-  },
+  ,
+    "note": "Served by backend: Overpass171f"},
   "elements": [
 
 {
@@ -151,7 +152,7 @@
   "tags": {
     "addr:city": "San Ignacio de Velasco",
     "alt_name": "Frigorifico Chiquitano",
-    "contact:phone": "+591-3-3888140",
+    "contact:phone": "+591 3 3888140",
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Frigorifico BFC S.A."
@@ -226,8 +227,8 @@
     "addr:postcode": "2491BT",
     "addr:street": "Elbe",
     "industrial": "slaughterhouse",
-    "landuse": "industrial",
     "name": "Van der Burg & Bol",
+    "office": "company",
     "source": "BAG",
     "source:date": "2013-11-26",
     "website": "https://www.vanderburgbol.nl/"
@@ -244,8 +245,8 @@
     "addr:postcode": "2491BT",
     "addr:street": "Elbe",
     "industrial": "slaughterhouse",
-    "landuse": "industrial",
     "name": "Vee- en vleeshandel A.G. Scholtes",
+    "office": "company",
     "source": "BAG",
     "source:date": "2013-11-26",
     "website": "https://www.agscholtes.nl/"
@@ -262,8 +263,8 @@
     "addr:postcode": "2491BS",
     "addr:street": "Elbe",
     "industrial": "slaughterhouse",
-    "landuse": "industrial",
     "name": "Dopa Meat Processing",
+    "office": "company",
     "source": "BAG",
     "source:date": "2013-11-26",
     "website": "https://www.dopameat.nl/"
@@ -302,6 +303,103 @@
 },
 {
   "type": "node",
+  "id": 2685598895,
+  "lat": 52.1852470,
+  "lon": 5.9866287,
+  "tags": {
+    "addr:city": "Apeldoorn",
+    "addr:housenumber": "9",
+    "addr:postcode": "7332BH",
+    "addr:street": "Saba",
+    "animal": "calf",
+    "description": "Slachthuis voor kalfjes onder permanent toezicht van de NVWA.",
+    "email": "info@esafoods.com",
+    "industrial": "slaughterhouse",
+    "name": "ESA",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "operator": "VanDrie Group",
+    "phone": "+31 55 549 8222",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "website": "https://www.esafoods.com"
+  }
+},
+{
+  "type": "node",
+  "id": 2690402796,
+  "lat": 51.9889568,
+  "lon": 6.5782618,
+  "tags": {
+    "addr:city": "Lichtenvoorde",
+    "addr:housenumber": "15",
+    "addr:postcode": "7131PA",
+    "addr:street": "Nijverheidsstraat",
+    "animal": "pig",
+    "description": "Slachthuis voor varkens",
+    "industrial": "slaughterhouse",
+    "name": "Slachthuis Lichtenvoorde",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "operator": "Pigarné B.V",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "website": "https://pigarne.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 2693235367,
+  "lat": 52.0505553,
+  "lon": 6.6240893,
+  "tags": {
+    "addr:city": "Groenlo",
+    "addr:housenumber": "8",
+    "addr:postcode": "7141JH",
+    "addr:street": "Den Sliem",
+    "animal": "pig",
+    "branch": "Groenlo",
+    "description": "slachthuis voor varkens, rond de 1,3 miljoen per jaar",
+    "industrial": "slaughterhouse",
+    "name": "Vion",
+    "note": "Slachtvolume per jaar is gebaseerd op de 25.000 varkens per week gepubliceerd op Vions website.",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "official_name": "Vion Groenlo B.V.",
+    "operator": "Vion Food Group",
+    "operator:website": "https://www.vionfoodgroup.com",
+    "operator:wikidata": "Q495334",
+    "phone": "+31 88 9954400",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "website": "https://www.vionfoodgroup.com/nl/locaties/vion-groenlo-b-v"
+  }
+},
+{
+  "type": "node",
+  "id": 2717375699,
+  "lat": 52.2040406,
+  "lon": 5.4651741,
+  "tags": {
+    "addr:city": "Nijkerkerveen",
+    "addr:housenumber": "118a",
+    "addr:postcode": "3864NG",
+    "addr:street": "Amersfoortseweg",
+    "animal": "chicken",
+    "description": "slachthuis voor kippen",
+    "industrial": "slaughterhouse",
+    "name": "Van den Bor",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "official_name": "v.d. Bor Pluimveeslachterij B.V.",
+    "phone": "+31 33 2580188",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "website": "https://vandenborpluimvee.nl"
+  }
+},
+{
+  "type": "node",
   "id": 2717697503,
   "lat": 52.2334997,
   "lon": 5.4695734,
@@ -312,10 +410,398 @@
     "addr:street": "Galvanistraat",
     "industrial": "slaughterhouse",
     "man_made": "works",
-    "name": "Storteboom Nijkerk B.V.",
+    "name": "Storteboom",
+    "office": "company",
+    "official_name": "Storteboom Nijkerk B.V.",
     "source": "BAG",
     "source:date": "2014-02-11",
-    "website": "https://www.2sistersstorteboom.nl/"
+    "website": "https://www.2sistersstorteboom.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 2719454203,
+  "lat": 52.1997582,
+  "lon": 5.5277857,
+  "tags": {
+    "addr:city": "Nijkerk",
+    "addr:housenumber": "2",
+    "addr:postcode": "3862PK",
+    "addr:street": "Bulderweg",
+    "animal": "sheep;cow;horse;",
+    "description": "Slachthuis voor koeien, schapen en paarden.",
+    "industrial": "slaughterhouse",
+    "name": "Slachterij Henk Worst",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "office": "company",
+    "official_name": "Slachterij Henk Worst B.V.",
+    "source": "BAG",
+    "source:date": "2014-02-11"
+  }
+},
+{
+  "type": "node",
+  "id": 2731354512,
+  "lat": 52.0850186,
+  "lon": 5.4704080,
+  "tags": {
+    "addr:city": "Scherpenzeel",
+    "addr:housenumber": "13",
+    "addr:postcode": "3925CK",
+    "addr:street": "'t Zwarte Land",
+    "animal": "pig",
+    "branch": "Scherpenzeel",
+    "industrial": "slaughterhouse",
+    "name": "Vion",
+    "office": "company",
+    "official_name": "Vion Scherpenzeel B.V.",
+    "operator": "Vion Food Group",
+    "operator:website": "https://www.vionfoodgroup.com",
+    "operator:wikidata": "Q495334",
+    "phone": "+31 88 9954800",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "website": "https://www.vionfoodgroup.com/nl/locaties/vion-scherpenzeel-b-v"
+  }
+},
+{
+  "type": "node",
+  "id": 2731678448,
+  "lat": 52.1769492,
+  "lon": 5.6960674,
+  "tags": {
+    "addr:city": "Stroe",
+    "addr:housenumber": "2",
+    "addr:postcode": "3776LP",
+    "addr:street": "Wolweg",
+    "animal": "chicken",
+    "description": "slachthuis voor kippen",
+    "industrial": "slaughterhouse",
+    "name": "Pluimveeverwerking Jan van Ee",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "official_name": "Pluimveeverwerking Jan van Ee B.V.",
+    "phone": "+31 342 441305",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "website": "https://janvanee.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 2736690875,
+  "lat": 52.8802887,
+  "lon": 5.9951685,
+  "tags": {
+    "addr:city": "Wolvega",
+    "addr:housenumber": "62",
+    "addr:postcode": "8471AM",
+    "addr:street": "Haulerweg",
+    "animal": "cow",
+    "industrial": "slaughterhouse",
+    "name": "Slachthuis Wolvega",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "office": "company",
+    "operator": "VDS Wolvega B.V.",
+    "source": "BAG",
+    "source:date": "2014-02-11"
+  }
+},
+{
+  "type": "node",
+  "id": 2737707131,
+  "lat": 52.1615807,
+  "lon": 5.9906962,
+  "tags": {
+    "addr:city": "Lieren",
+    "addr:housenumber": "10",
+    "addr:postcode": "7364BR",
+    "addr:street": "Molenvaart",
+    "animal": "boar;cow;deer;game;goat;lamb;pig;sheep",
+    "description": "Slachthuis voor koeien, varkens, schapen, lammetjes, geiten, wild, herten en zwijnen.",
+    "industrial": "slaughterhouse",
+    "name": "Slagerij ter Weele",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "website": "https://slagerijterweele.nl/"
+  }
+},
+{
+  "type": "node",
+  "id": 2741051564,
+  "lat": 51.7036400,
+  "lon": 5.2831233,
+  "tags": {
+    "addr:city": "'s-Hertogenbosch",
+    "addr:housenumber": "21",
+    "addr:postcode": "5222AE",
+    "addr:street": "Veemarktkade",
+    "animal": "calf",
+    "description": "Slachthuis voor kalfjes, zo'n 390.000 kalfjes per jaar.",
+    "industrial": "slaughterhouse",
+    "name": "Vitelco",
+    "note": "Het aantal kalfjes per jaar is gebaseerd op de 7500 kalfjes per week uit het document https://www.ruysgroep.nl/media/ruys-groep-pali-group-voedingindustrie-mei-2024.pdf",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "official_name": "Vitelco B.V.",
+    "operator": "PALI Group",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "https://www.vitelco.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 2742692539,
+  "lat": 53.2094745,
+  "lon": 6.6056716,
+  "tags": {
+    "addr:city": "Groningen",
+    "addr:housenumber": "30",
+    "addr:postcode": "9723TM",
+    "addr:street": "Gotenburgweg",
+    "animal": "cow;calf;pig;lamb;sheep",
+    "description": "Slachthuis voor koeien, kalfjes, lammetjes en varkens.",
+    "industrial": "slaughterhouse",
+    "man_made": "works",
+    "name": "Kroon Vlees",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "office": "company",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "https://www.kroonvlees.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 2743340055,
+  "lat": 52.2343124,
+  "lon": 6.0844350,
+  "tags": {
+    "addr:city": "Twello",
+    "addr:housenumber": "42",
+    "addr:postcode": "7391ZV",
+    "addr:street": "Nijverheidsstraat",
+    "animal": "goat;lamb;sheep",
+    "description": "Slachthuis voor schapen, lammetjes en geiten.",
+    "industrial": "slaughterhouse",
+    "man_made": "works",
+    "name": "Slachthuis Twello",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "office": "company",
+    "operator": "Slachthuis Vee En Vleeshandel Mulder B.V.",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "https://www.muldervlees.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 2751084357,
+  "lat": 52.8231875,
+  "lon": 5.9621470,
+  "tags": {
+    "addr:city": "Oldemarkt",
+    "addr:housenumber": "6",
+    "addr:postcode": "8375HJ",
+    "addr:street": "de Boterberg",
+    "animal": "cow",
+    "description": "slachthuis voor koeien",
+    "industrial": "slaughterhouse",
+    "name": "Slagerij ATS OIdemarkt",
+    "office": "company",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "https://www.slagerijatsoldemarkt.com"
+  }
+},
+{
+  "type": "node",
+  "id": 2756014208,
+  "lat": 52.2228018,
+  "lon": 6.8425349,
+  "tags": {
+    "addr:city": "Enschede",
+    "addr:housenumber": "74",
+    "addr:postcode": "7547SP",
+    "addr:street": "Het Lentfert",
+    "animal": "cow",
+    "branch": "Enschede",
+    "industrial": "slaughterhouse",
+    "name": "Vion",
+    "office": "company",
+    "official_name": "Vion Enschede B.V.",
+    "operator": "Vion Food Group",
+    "operator:website": "https://www.vionfoodgroup.com",
+    "operator:wikidata": "Q495334",
+    "phone": "+31 53 4864444",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "https://www.vionfoodgroup.com/nl/locaties/vion-enschede-b-v"
+  }
+},
+{
+  "type": "node",
+  "id": 2757198210,
+  "lat": 52.0016026,
+  "lon": 6.5210516,
+  "tags": {
+    "addr:city": "Zieuwent",
+    "addr:housenumber": "17",
+    "addr:postcode": "7136LE",
+    "addr:street": "Dorpsstraat",
+    "animal": "calf;cow;goat;pig;sheep",
+    "description": "Slachthuis voor varken, speenbiggen, koeien, kalfjes, schapen en geiten.",
+    "industrial": "slaughterhouse",
+    "name": "Slachthuis Zieuwent",
+    "notes": "Bron voor diersoorten: https://www.smaakacademieachterhoek.nl/kennisbank/rund/slachterij-beerten-in-zieuwent",
+    "office": "company",
+    "operator": "Firma H. Beerten en Zoon",
+    "product": "meat",
+    "source": "BAG",
+    "source:date": "2014-03-24"
+  }
+},
+{
+  "type": "node",
+  "id": 2758818213,
+  "lat": 51.8685767,
+  "lon": 6.3554650,
+  "tags": {
+    "addr:city": "Gendringen",
+    "addr:housenumber": "8",
+    "addr:postcode": "7081HR",
+    "addr:street": "Ringweg",
+    "animal": "cow;lamb;sheep",
+    "industrial": "slaughterhouse",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "source": "BAG",
+    "source:date": "2014-03-24"
+  }
+},
+{
+  "type": "node",
+  "id": 2758966805,
+  "lat": 51.3100840,
+  "lon": 3.3772155,
+  "tags": {
+    "addr:city": "Sluis",
+    "addr:country": "NL",
+    "addr:housenumber": "83",
+    "addr:postcode": "4524JC",
+    "addr:street": "St. Annastraat",
+    "alt_name": "Slachthuis Sluis",
+    "animal": "cow;sheep",
+    "description": "slachthuis voor runderen en schapen",
+    "industrial": "slaughterhouse",
+    "name": "Firma Gebroeders Gijzels",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "office": "company",
+    "official_name": "Firma Gebr. Gijzels",
+    "product": "meat",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "https://www.gijzels.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 2765407000,
+  "lat": 51.9980646,
+  "lon": 4.6043162,
+  "tags": {
+    "addr:city": "Zevenhuizen",
+    "addr:housenumber": "15a",
+    "addr:postcode": "2761JH",
+    "addr:street": "Bierhoogtweg",
+    "animal": "chicken",
+    "diet:halal": "yes",
+    "industrial": "slaughterhouse",
+    "name": "Clazing",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "official_name": "Exportslachterij Clazing",
+    "phone": "+31 180 632247",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "https://www.clazing.nl/"
+  }
+},
+{
+  "type": "node",
+  "id": 2767896818,
+  "lat": 52.0889245,
+  "lon": 5.6063884,
+  "tags": {
+    "addr:city": "Lunteren",
+    "addr:housenumber": "4",
+    "addr:postcode": "6741LW",
+    "addr:street": "Vaarkampseweg",
+    "animal": "cow;pig;sheep",
+    "industrial": "slaughterhouse",
+    "name": "Huisslachter Tiemen Visser B.V.",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "source": "BAG",
+    "source:date": "2014-03-24"
+  }
+},
+{
+  "type": "node",
+  "id": 2773150551,
+  "lat": 53.0463483,
+  "lon": 6.7060427,
+  "tags": {
+    "addr:city": "Anloo",
+    "addr:housenumber": "35",
+    "addr:postcode": "9467PB",
+    "addr:street": "Annerweg",
+    "animal": "cow;pig;sheep",
+    "industrial": "slaughterhouse",
+    "name": "ABZ Anloo",
+    "nvwa_toezicht": "klein_slachthuis",
+    "office": "company",
+    "official_name": "ABZ Anloo B.V.",
+    "source": "BAG",
+    "source:date": "2014-03-24"
+  }
+},
+{
+  "type": "node",
+  "id": 2773490682,
+  "lat": 52.1558971,
+  "lon": 6.7314318,
+  "tags": {
+    "addr:city": "Haaksbergen",
+    "addr:housenumber": "53",
+    "addr:postcode": "7481KE",
+    "addr:street": "Spoelsterstraat",
+    "animal": "cow;goat;lamb;pig;sheep;water buffalo",
+    "email": "info@slachthuishaaksbergen.nl",
+    "industrial": "slaughterhouse",
+    "name": "Slachthuis Haaksbergen",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "phone": "+31 53 5721806",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "https://www.slachthuishaaksbergen.nl/"
+  }
+},
+{
+  "type": "node",
+  "id": 2773516320,
+  "lat": 51.7776749,
+  "lon": 5.3174030,
+  "tags": {
+    "addr:city": "Kerkdriel",
+    "addr:housenumber": "2",
+    "addr:postcode": "5331PN",
+    "addr:street": "Luttel Inghweg",
+    "animal": "cow;goat;sheep",
+    "industrial": "slaughterhouse",
+    "name": "Willem Hooijmans Slachterij Vee-Vleeshandel",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "source": "BAG",
+    "source:date": "2014-03-24"
   }
 },
 {
@@ -328,15 +814,77 @@
     "addr:housenumber": "48",
     "addr:postcode": "6902PK",
     "addr:street": "Edisonstraat",
-    "contact:email": "info@compaxovlees.nl",
-    "contact:fax": "+31 316 584 445",
-    "contact:phone": "+31 316 584 444",
-    "contact:website": "https://compaxovlees.nl",
+    "animal": "pig",
+    "description": "Slachthuis voor varkens",
+    "email": "info@compaxovlees.nl",
+    "fax": "+31 316 584 445",
     "industrial": "slaughterhouse",
     "man_made": "works",
-    "name": "Compaxo Vlees Zevenaar BV",
+    "name": "Compaxo Vlees",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "official_name": "Compaxo Vlees Zevenaar BV",
+    "phone": "+31 316 584 444",
     "source": "BAG",
-    "source:date": "2014-03-24"
+    "source:date": "2014-03-24",
+    "website": "https://compaxovlees.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 2776156766,
+  "lat": 52.6602110,
+  "lon": 5.1057541,
+  "tags": {
+    "addr:city": "Blokker",
+    "addr:housenumber": "7",
+    "addr:postcode": "1695GD",
+    "addr:street": "Gildenweg",
+    "animal": "chicken",
+    "branch": "Blokker",
+    "description": "slachthuis voor kippen",
+    "email": "blokker@plukon.nl",
+    "industrial": "slaughterhouse",
+    "name": "Plukon",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "official_name": "Plukon Blokker BV",
+    "operator": "Plukon",
+    "operator:website": "https://www.plukon.nl",
+    "operator:wikidata": "Q2221624",
+    "phone": "+31 229 262720",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "https://www.plukon.nl/contact/plukon-blokker/"
+  }
+},
+{
+  "type": "node",
+  "id": 2780936998,
+  "lat": 52.2452591,
+  "lon": 6.5894065,
+  "tags": {
+    "addr:city": "Goor",
+    "addr:housenumber": "10",
+    "addr:postcode": "7471ST",
+    "addr:street": "Breukersweg",
+    "animal": "chicken",
+    "branch": "Goor",
+    "description": "slachthuis voor kippen",
+    "email": "goor@plukon.nl",
+    "industrial": "slaughterhouse",
+    "man_made": "works",
+    "name": "Plukon",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "official_name": "Plukon Goor B.V.",
+    "operator": "Plukon",
+    "operator:website": "https://www.plukon.nl",
+    "operator:wikidata": "Q2221624",
+    "phone": "+31 547 284868",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "https://www.plukon.nl/contact/plukon-goor/"
   }
 },
 {
@@ -351,6 +899,27 @@
     "addr:street": "Diepersestraat",
     "industrial": "slaughterhouse",
     "name": "Islamitische Slachtplaats Kurban",
+    "office": "company",
+    "source": "BAG",
+    "source:date": "2014-03-24"
+  }
+},
+{
+  "type": "node",
+  "id": 2789402028,
+  "lat": 51.5350640,
+  "lon": 4.5842517,
+  "tags": {
+    "addr:city": "Sprundel",
+    "addr:housenumber": "16",
+    "addr:postcode": "4714RE",
+    "addr:street": "Lange Hei",
+    "animal": "cow;pig",
+    "industrial": "slaughterhouse",
+    "name": "De Heerens Vleeshandel",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "office": "company",
+    "official_name": "De Heerens Vleeshandel B.V.",
     "source": "BAG",
     "source:date": "2014-03-24"
   }
@@ -365,11 +934,145 @@
     "addr:housenumber": "8",
     "addr:postcode": "7554TX",
     "addr:street": "Toermalijnstraat",
-    "contact:website": "http://www.slachthuis-twente.eu/content/2013/04/home",
+    "industrial": "slaughterhouse",
+    "name": "Slachthuis Twente",
+    "office": "company",
+    "product": "meat",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "http://www.slachthuis-twente.eu"
+  }
+},
+{
+  "type": "node",
+  "id": 2793532935,
+  "lat": 51.9563043,
+  "lon": 4.6180071,
+  "tags": {
+    "addr:city": "Nieuwerkerk aan den IJssel",
+    "addr:housenumber": "114",
+    "addr:postcode": "2911CJ",
+    "addr:street": "'s-Gravenweg",
+    "animal": "calf;cow",
+    "description": "Kalverslachterij",
     "industrial": "slaughterhouse",
     "landuse": "industrial",
-    "name": "Slachthuis Twente",
+    "name": "Slachthuis T. Boer en Zonen",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "operator": "VanDrie Group",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "https://www.boer.com"
+  }
+},
+{
+  "type": "node",
+  "id": 2795380926,
+  "lat": 51.8332081,
+  "lon": 4.9417749,
+  "tags": {
+    "addr:city": "Gorinchem",
+    "addr:housenumber": "25",
+    "addr:postcode": "4202MS",
+    "addr:street": "Avelingen-West",
+    "branch": "Gorinchem",
+    "description": "Voormalig slachthuis waar zo'n 13 miljoen varkens zijn geslacht. Het slachten vindt tegenwoordig plaats op de hoofdvestiging in IJsselstein.",
+    "industrial": "slaughterhouse",
+    "man_made": "works",
+    "name": "Westfort",
+    "office": "company",
+    "phone": "+31 183 66 51 00",
     "product": "meat",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "https://westfort.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 2798157904,
+  "lat": 53.1823250,
+  "lon": 6.1820109,
+  "tags": {
+    "addr:city": "Surhuisterveen",
+    "addr:housenumber": "6",
+    "addr:postcode": "9231HV",
+    "addr:street": "Grensweg",
+    "animal": "cow",
+    "description": "slachthuis voor koeien",
+    "industrial": "slaughterhouse",
+    "name": "Kamminga Slachtbedrijf",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "office": "company",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "http://www.kammingaslachtbedrijfbv.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 2806843579,
+  "lat": 51.9351250,
+  "lon": 4.9964994,
+  "tags": {
+    "addr:city": "Meerkerk",
+    "addr:housenumber": "113",
+    "addr:postcode": "4231CC",
+    "addr:street": "Zouwendijk",
+    "animal": "cow;pig",
+    "industrial": "slaughterhouse",
+    "name": "Slacht- en Grossiersbedrijf Barten B.V.",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "source": "BAG",
+    "source:date": "2014-03-24"
+  }
+},
+{
+  "type": "node",
+  "id": 2806977101,
+  "lat": 52.6068895,
+  "lon": 6.4814251,
+  "tags": {
+    "addr:city": "Dedemsvaart",
+    "addr:housenumber": "135",
+    "addr:postcode": "7701AD",
+    "addr:street": "Langewijk",
+    "animal": "chicken",
+    "branch": "Dedemsvaart",
+    "description": "slachthuis voor kippen",
+    "email": "dedemsvaart@plukon.nl",
+    "industrial": "slaughterhouse",
+    "name": "Plukon",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "official_name": "Plukon Dedemsvaart B.V.",
+    "operator": "Plukon",
+    "operator:website": "https://www.plukon.nl",
+    "operator:wikidata": "Q2221624",
+    "phone": "+31 523 625100",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "https://www.plukon.nl/contact/plukon-dedemsvaart/"
+  }
+},
+{
+  "type": "node",
+  "id": 2815047997,
+  "lat": 51.5908245,
+  "lon": 5.6164006,
+  "tags": {
+    "addr:city": "Erp",
+    "addr:housenumber": "8",
+    "addr:postcode": "5469DZ",
+    "addr:street": "Franseweg",
+    "animal": "cow",
+    "description": "Slachthuis onder permanent toezicht van de NVWA in de categorie roodvlees.",
+    "industrial": "slaughterhouse",
+    "name": "Slachterij Erp",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "operator": "Slachterij Erp B.V.",
     "source": "BAG",
     "source:date": "2014-03-24"
   }
@@ -384,9 +1087,13 @@
     "addr:housenumber": "7",
     "addr:postcode": "6942GE",
     "addr:street": "Bierboomstraat",
-    "contact:phone": "+31 316 228 081",
+    "animal": "cow",
     "industrial": "slaughterhouse",
-    "name": "RKKB Vleeshandel B.V.",
+    "name": "RKKB Vleeshandel",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "office": "company",
+    "official_name": "RKKB Vleeshandel B.V.",
+    "phone": "+31 316 228 081",
     "source": "BAG",
     "source:date": "2014-03-24"
   }
@@ -414,8 +1121,9 @@
     "addr:street": "Elektronweg",
     "email": "info@helalfoodbv.nl",
     "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Helal Food B.V.",
+    "name": "Helal Food",
+    "office": "company",
+    "official_name": "Helal Food B.V.",
     "opening_hours": "Mo-Fr 09:00-17:00; Sa 10:00-16:00",
     "operator": "Helal Food B.V.",
     "phone": "+31 30 241 0400",
@@ -436,6 +1144,175 @@
 },
 {
   "type": "node",
+  "id": 2825937391,
+  "lat": 52.2931986,
+  "lon": 6.9084782,
+  "tags": {
+    "addr:city": "Oldenzaal",
+    "addr:housenumber": "9",
+    "addr:postcode": "7575EJ",
+    "addr:street": "Zutphenstraat",
+    "animal": "cow",
+    "description": "Slachthuis voor koeien",
+    "industrial": "slaughterhouse",
+    "name": "Slachthuis Oldenzaal",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "office": "company",
+    "operator": "Vleesvee Integratie Twente B.V.",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "website": "https://www.vitwente.nl/dierenwelzijn/"
+  }
+},
+{
+  "type": "node",
+  "id": 2830046691,
+  "lat": 53.1513336,
+  "lon": 6.3633990,
+  "tags": {
+    "addr:city": "Leek",
+    "addr:housenumber": "23",
+    "addr:postcode": "9351NR",
+    "addr:street": "Mulderspark",
+    "animal": "chicken",
+    "description": "Slachthuis voor kippen.",
+    "industrial": "slaughterhouse",
+    "name": "Pluimveeslachterij Gebr. Heijs",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "source": "BAG",
+    "source:date": "2014-03-24"
+  }
+},
+{
+  "type": "node",
+  "id": 2840062020,
+  "lat": 50.9111238,
+  "lon": 5.9413455,
+  "tags": {
+    "addr:city": "Hoensbroek",
+    "addr:housenumber": "15",
+    "addr:postcode": "6433KG",
+    "addr:street": "De Koumen",
+    "animal": "lamb;sheep",
+    "diet:halal": "yes",
+    "industrial": "slaughterhouse",
+    "name": "Leclerq B.V.",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "source": "BAG",
+    "source:date": "2014-03-24"
+  }
+},
+{
+  "type": "node",
+  "id": 2842049272,
+  "lat": 52.7251328,
+  "lon": 6.4677562,
+  "tags": {
+    "addr:city": "Hoogeveen",
+    "addr:housenumber": "12",
+    "addr:postcode": "7901EA",
+    "addr:street": "Griendtsveenweg",
+    "animal": "cow;pig",
+    "industrial": "slaughterhouse",
+    "name": "Slagerij van Raalte",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "operator": "VOF Slagerij van Raalte",
+    "source": "BAG",
+    "source:date": "2014-05-07"
+  }
+},
+{
+  "type": "node",
+  "id": 2843737404,
+  "lat": 51.5664295,
+  "lon": 5.1033293,
+  "tags": {
+    "addr:city": "Tilburg",
+    "addr:housenumber": "28",
+    "addr:postcode": "5013BD",
+    "addr:street": "Enschotsestraat",
+    "animal": "cow",
+    "branch": "Tilburg",
+    "description": "slachthuis runderen",
+    "industrial": "slaughterhouse",
+    "name": "Vion",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "official_name": "Vion Tilburg B.V.",
+    "operator": "Vion Food Group",
+    "operator:website": "https://www.vionfoodgroup.com",
+    "operator:wikidata": "Q495334",
+    "phone": "+31 13 4620800",
+    "product": "meat",
+    "ref:bag": "0855100000825562",
+    "source": "BAG",
+    "source:date": "2014-05-07",
+    "website": "https://www.vionfoodgroup.com/nl/locaties/vion-tilburg-b-v"
+  }
+},
+{
+  "type": "node",
+  "id": 2851086328,
+  "lat": 51.6681141,
+  "lon": 4.7743878,
+  "tags": {
+    "addr:city": "Wagenberg",
+    "addr:housenumber": "3A",
+    "addr:postcode": "4845PL",
+    "addr:street": "Scheerbiesstraat",
+    "animal": "cow",
+    "industrial": "slaughterhouse",
+    "name": "Slager Havermans",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "operator": "J.F.M. Havermans B.V.",
+    "source": "BAG",
+    "source:date": "2014-05-07"
+  }
+},
+{
+  "type": "node",
+  "id": 2852566891,
+  "lat": 51.3881186,
+  "lon": 5.7276256,
+  "tags": {
+    "addr:city": "Someren",
+    "addr:housenumber": "1",
+    "addr:postcode": "5711CW",
+    "addr:street": "Mortelweg",
+    "animal": "cow;pig",
+    "description": "Slachthuis voor koeien en varkens",
+    "industrial": "slaughterhouse",
+    "name": "Slachthuis Tomassen Someren",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "product": "meat",
+    "source": "BAG",
+    "source:date": "2014-05-07"
+  }
+},
+{
+  "type": "node",
+  "id": 2852879516,
+  "lat": 51.3648735,
+  "lon": 5.8829188,
+  "tags": {
+    "addr:city": "Neerkant",
+    "addr:housenumber": "10a",
+    "addr:postcode": "5758RN",
+    "addr:street": "Vuurlinie",
+    "animal": "cow;pig;sheep",
+    "industrial": "slaughterhouse",
+    "name": "Slachthuis Neerkant",
+    "nvwa_toezicht": "klein_slachthuis",
+    "office": "company",
+    "operator": "'t Zinkske",
+    "source": "BAG",
+    "source:date": "2014-05-07"
+  }
+},
+{
+  "type": "node",
   "id": 2852969395,
   "lat": -20.5342406,
   "lon": -49.3116117,
@@ -449,6 +1326,295 @@
 },
 {
   "type": "node",
+  "id": 2853450381,
+  "lat": 52.3474968,
+  "lon": 5.9920702,
+  "tags": {
+    "addr:city": "Epe",
+    "addr:housenumber": "2",
+    "addr:postcode": "8161PM",
+    "addr:street": "Oenerweg",
+    "animal": "cow;pig",
+    "description": "Slachthuis voor koeien en varkens.",
+    "industrial": "slaughterhouse",
+    "man_made": "works",
+    "name": "Slachthuis Gosschalk",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "operator": "Exportslachterij Family Beef B.V.",
+    "source": "BAG",
+    "source:date": "2014-05-07",
+    "website": "https://familybeef.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 2853454007,
+  "lat": 52.3442118,
+  "lon": 5.9935988,
+  "tags": {
+    "addr:city": "Epe",
+    "addr:housenumber": "8",
+    "addr:postcode": "8161PG",
+    "addr:street": "Kweekweg",
+    "animal": "chicken",
+    "description": "slachthuis voor kippen",
+    "industrial": "slaughterhouse",
+    "name": "Pluimveeslachterij G.P. Remkes",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "source": "BAG",
+    "source:date": "2014-05-07"
+  }
+},
+{
+  "type": "node",
+  "id": 2854624924,
+  "lat": 52.3606262,
+  "lon": 5.6384271,
+  "tags": {
+    "addr:city": "Harderwijk",
+    "addr:housenumber": "7",
+    "addr:postcode": "3846BG",
+    "addr:street": "Buys Ballotstraat",
+    "animal": "cow;goat;lamb;sheep",
+    "diet": "halal",
+    "industrial": "slaughterhouse",
+    "name": "Ipekçi Slachterij B.V.",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "source": "BAG",
+    "source:date": "2014-05-07"
+  }
+},
+{
+  "type": "node",
+  "id": 2864871724,
+  "lat": 52.2655204,
+  "lon": 5.1212445,
+  "tags": {
+    "addr:city": "'s-Graveland",
+    "addr:housenumber": "30",
+    "addr:postcode": "1243HV",
+    "addr:street": "De Boomgaard",
+    "description": "slachthuis",
+    "industrial": "slaughterhouse",
+    "name": "Slachterij 's-Graveland",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "office": "company",
+    "source": "BAG",
+    "source:date": "2014-05-07"
+  }
+},
+{
+  "type": "node",
+  "id": 2869044591,
+  "lat": 52.1309132,
+  "lon": 5.0711583,
+  "tags": {
+    "addr:city": "Oud Zuilen",
+    "addr:housenumber": "6",
+    "addr:postcode": "3611AT",
+    "addr:street": "Groeneweg",
+    "animal": "chicken;duck;rabbit;turkey",
+    "description": "halal slachthuis voor kippen, eenden, kalkoenen en konijnen",
+    "diet:halal": "yes",
+    "industrial": "slaughterhouse",
+    "name": "De Frissche Roemer",
+    "office": "company",
+    "product": "meat",
+    "source": "BAG",
+    "source:date": "2014-05-07",
+    "website": "https://www.halalgeslacht.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 2872187361,
+  "lat": 51.4153272,
+  "lon": 5.7457400,
+  "tags": {
+    "addr:city": "Asten",
+    "addr:housenumber": "6",
+    "addr:postcode": "5721VV",
+    "addr:street": "Laagveld",
+    "animal": "pig",
+    "description": "slachthuis",
+    "industrial": "slaughterhouse",
+    "name": "Slachthuis Henk van Kemenade",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "office": "company",
+    "official_name": "Slachthuis Henk van Kemenade B.V.",
+    "source": "BAG",
+    "source:date": "2014-05-20"
+  }
+},
+{
+  "type": "node",
+  "id": 2877555001,
+  "lat": 52.2575332,
+  "lon": 4.9914524,
+  "tags": {
+    "addr:city": "Baambrugge",
+    "addr:housenumber": "11B",
+    "addr:postcode": "1396JC",
+    "addr:street": "Rijksstraatweg",
+    "animal": "cow",
+    "industrial": "slaughterhouse",
+    "name": "Slachthuis Baambrugge",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "office": "company",
+    "operator": "Gebr. F.K. en G.F.H. Korver B.V",
+    "product": "meat",
+    "source": "BAG",
+    "source:date": "2014-05-24"
+  }
+},
+{
+  "type": "node",
+  "id": 2879956622,
+  "lat": 52.5443007,
+  "lon": 4.8206990,
+  "tags": {
+    "addr:city": "Oost-Graftdijk",
+    "addr:housenumber": "109",
+    "addr:postcode": "1487MD",
+    "addr:street": "Oostgraftdijk",
+    "animal": "cow;horse;pig;sheep",
+    "description": "slachthuis",
+    "industrial": "slaughterhouse",
+    "name": "Abattoir Noord-Holland B.V.",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "office": "company",
+    "operator": "Abbatoir Noord-Holland B.V.",
+    "source": "BAG",
+    "source:date": "2014-05-25"
+  }
+},
+{
+  "type": "node",
+  "id": 2882266788,
+  "lat": 52.1501427,
+  "lon": 5.0221073,
+  "tags": {
+    "addr:city": "Maarssen",
+    "addr:housenumber": "36a",
+    "addr:postcode": "3603EB",
+    "addr:street": "Maarssenbroeksedijk Oost",
+    "description": "slachthuis",
+    "industrial": "slaughterhouse",
+    "name": "Slachthuis Van der Horst",
+    "office": "company",
+    "product": "meat",
+    "source": "BAG",
+    "source:date": "2014-05-26"
+  }
+},
+{
+  "type": "node",
+  "id": 2889173722,
+  "lat": 52.1609684,
+  "lon": 4.9944743,
+  "tags": {
+    "addr:city": "Breukelen",
+    "addr:housenumber": "16",
+    "addr:postcode": "3621MX",
+    "addr:street": "Keulschevaart",
+    "animal": "chicken",
+    "description": "Slachthuis voor kippen",
+    "industrial": "slaughterhouse",
+    "name": "Pluimveeslachterij C. van Miert",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "official_name": "Pluimveeslachterij C. van Miert B.V.",
+    "source": "BAG",
+    "source:date": "2014-05-30",
+    "website": "https://www.slachterijcvanmiert.com"
+  }
+},
+{
+  "type": "node",
+  "id": 2889173731,
+  "lat": 52.1605146,
+  "lon": 4.9949111,
+  "tags": {
+    "addr:city": "Breukelen",
+    "addr:housenumber": "18",
+    "addr:postcode": "3621MX",
+    "addr:street": "Keulschevaart",
+    "animal": "goat;sheep",
+    "description": "slachthuis voor geiten en schapen",
+    "industrial": "slaughterhouse",
+    "name": "International Meat Processing Services",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "short_name": "IMPS",
+    "source": "BAG",
+    "source:date": "2014-05-30"
+  }
+},
+{
+  "type": "node",
+  "id": 2893996143,
+  "lat": 52.4297944,
+  "lon": 4.8168213,
+  "tags": {
+    "addr:city": "Zaandam",
+    "addr:housenumber": "32",
+    "addr:postcode": "1507BR",
+    "addr:street": "Gerrit Bolkade",
+    "industrial": "slaughterhouse",
+    "name": "Y markt en slachthuis B.V.",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "office": "company",
+    "operator": "Slachthuis en Slagerij Yakhlaf B.V.",
+    "source": "BAG",
+    "source:date": "2014-06-01"
+  }
+},
+{
+  "type": "node",
+  "id": 2894375457,
+  "lat": 52.1221500,
+  "lon": 4.8933549,
+  "tags": {
+    "addr:city": "Kamerik",
+    "addr:housenumber": "106A",
+    "addr:postcode": "3471GS",
+    "addr:street": "Mijzijde",
+    "animal": "calf;cow;goat;horse;pig;sheep",
+    "industrial": "slaughterhouse",
+    "name": "Firma Tuithof",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "office": "company",
+    "phone": "+31 348 401465",
+    "source": "BAG",
+    "source:date": "2014-06-01",
+    "website": "https://www.firmatuithof.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 2896646091,
+  "lat": 52.2472733,
+  "lon": 5.6079945,
+  "tags": {
+    "addr:city": "Putten",
+    "addr:housenumber": "148",
+    "addr:postcode": "3881SL",
+    "addr:street": "Voorthuizerstraat",
+    "animal": "chicken",
+    "ground_transport": "yes",
+    "industrial": "slaughterhouse",
+    "name": "Storteboom Food Group B.V",
+    "nvwa_toezicht": "permanent",
+    "phone": "+31 88 7530753",
+    "source": "BAG",
+    "source:date": "2014-06-02",
+    "website": "https://www.storteboom.com"
+  }
+},
+{
+  "type": "node",
   "id": 2902838850,
   "lat": 51.4479596,
   "lon": 5.6987735,
@@ -457,11 +1623,124 @@
     "addr:housenumber": "4",
     "addr:postcode": "5704RH",
     "addr:street": "Roggedijk",
+    "animal": "pig",
+    "description": "slachthuis",
     "industrial": "slaughterhouse",
     "name": "Van Rooi Meat",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "operator": "Van Rooi",
+    "product": "meat",
+    "source": "BAG",
+    "source:date": "2014-06-06",
+    "website": "https://www.vanrooi.com"
+  }
+},
+{
+  "type": "node",
+  "id": 2919320665,
+  "lat": 52.0118913,
+  "lon": 5.0640486,
+  "tags": {
+    "addr:city": "IJsselstein",
+    "addr:housenumber": "18",
+    "addr:postcode": "3401MZ",
+    "addr:street": "Kamerlingh Onneslaan",
+    "animal": "pig",
+    "branch": "IJsselstein",
+    "description": "Slachthuis voor varkens.",
+    "industrial": "slaughterhouse",
+    "man_made": "works",
+    "name": "Westfort",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "old_name": "Egbert Kruiswijk",
+    "operator": "Westfort Vleesproducten",
+    "phone": "+31 30 760 78 00",
+    "source": "BAG",
+    "source:date": "2014-06-06",
+    "website": "https://westfort.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 2926529400,
+  "lat": 53.1399925,
+  "lon": 7.0525095,
+  "tags": {
+    "addr:city": "Winschoten",
+    "addr:housenumber": "12",
+    "addr:postcode": "9672AV",
+    "addr:street": "Oosterhavenkade",
+    "description": "slachthuis",
+    "industrial": "slaughterhouse",
+    "name": "Slachthuis Winschoten",
+    "office": "company",
+    "product": "meat",
+    "source": "BAG",
+    "source:date": "2014-06-15"
+  }
+},
+{
+  "type": "node",
+  "id": 2929492345,
+  "lat": 51.1899260,
+  "lon": 5.8024946,
+  "tags": {
+    "addr:city": "Hunsel",
+    "addr:housenumber": "5",
+    "addr:postcode": "6013SH",
+    "addr:street": "Swillerweg",
+    "animal": "chicken",
+    "description": "slachthuis voor kippen",
+    "industrial": "slaughterhouse",
+    "name": "Pluimveeslachterij Mieki Hunsel",
+    "nvwa_toezicht": "permanent",
     "office": "company",
     "source": "BAG",
-    "source:date": "2014-06-06"
+    "source:date": "2014-06-22",
+    "website": "https://www.miekihunselslachterij.com"
+  }
+},
+{
+  "type": "node",
+  "id": 2950827755,
+  "lat": 53.1126678,
+  "lon": 6.0620898,
+  "tags": {
+    "addr:city": "Drachten",
+    "addr:housenumber": "98a",
+    "addr:postcode": "9206AG",
+    "addr:street": "De Hemmen",
+    "animal": "pig",
+    "description": "Slachthuis voor varkens.",
+    "industrial": "slaughterhouse",
+    "man_made": "works",
+    "name": "Slachthuis Drachten",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "office": "company",
+    "operator": "D. Feenstra en Zonen B.V.",
+    "source": "BAG",
+    "source:date": "2014-07-06",
+    "website": "https://feenstravlees.nl/"
+  }
+},
+{
+  "type": "node",
+  "id": 2974871244,
+  "lat": 51.8877026,
+  "lon": 5.5853734,
+  "tags": {
+    "addr:city": "Druten",
+    "addr:housenumber": "4",
+    "addr:postcode": "6651KR",
+    "addr:street": "Industrieweg",
+    "animal": "cow;lamb;pig",
+    "industrial": "slaughterhouse",
+    "name": "Vleeshandel Willems B.V.",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "source": "BAG",
+    "source:date": "2014-07-21"
   }
 },
 {
@@ -470,16 +1749,130 @@
   "lat": 50.6009565,
   "lon": 10.6248483,
   "tags": {
+    "addr:city": "Suhl",
+    "addr:country": "DE",
+    "addr:housenumber": "12",
+    "addr:postcode": "98529",
+    "addr:street": "Winkeltal",
+    "addr:suburb": "Mäbendorf",
     "check_date": "2025-02-04",
+    "contact:email": "flugfuchs@t-online.de",
+    "contact:phone": "+49 3681 302817",
+    "contact:website": "http://www.landfleischerei-fuchs.de/",
     "dog": "no",
     "industrial": "slaughterhouse",
-    "internet_access": "no",
-    "name": "Landfleischerei Rainer Fuchs",
+    "landuse": "industrial",
+    "name": "Landfleischerei Fuchs",
     "nobrand": "yes",
     "opening_hours": "\"Nur Produktion, kein Verkauf!\"",
-    "organic": "yes",
-    "phone": "+49 3681 302817",
-    "website": "http://www.landfleischerei-fuchs.de/"
+    "operator": "Rainer Fuchs",
+    "organic": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3001007050,
+  "lat": 51.3374388,
+  "lon": 5.9358450,
+  "tags": {
+    "addr:city": "Beringe",
+    "addr:housenumber": "13",
+    "addr:postcode": "5986NH",
+    "addr:street": "Meijelseweg",
+    "animal": "chicken",
+    "description": "Slachthuis voor kippen",
+    "industrial": "slaughterhouse",
+    "name": "Van der Linden Poultry Products",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "official_name": "Van der Linden Poultry Products B.V.",
+    "source": "BAG",
+    "source:date": "2014-08-06",
+    "website": "https://vanderlindenpp.com"
+  }
+},
+{
+  "type": "node",
+  "id": 3001137717,
+  "lat": 52.0426838,
+  "lon": 4.9455394,
+  "tags": {
+    "addr:city": "Montfoort",
+    "addr:housenumber": "1",
+    "addr:postcode": "3417GJ",
+    "addr:street": "Julianalaan",
+    "animal": "calf;cow;lamb",
+    "industrial": "slaughterhouse",
+    "name": "Slachterij van Kooten B.V.",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "source": "BAG",
+    "source:date": "2014-08-06"
+  }
+},
+{
+  "type": "node",
+  "id": 3006350562,
+  "lat": 51.6543147,
+  "lon": 5.6472163,
+  "tags": {
+    "addr:city": "Uden",
+    "addr:housenumber": "5",
+    "addr:postcode": "5405AK",
+    "addr:street": "Frontstraat",
+    "animal": "chicken",
+    "description": "slachthuis voor kippen",
+    "industrial": "slaughterhouse",
+    "name": "KemperKip",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "office": "company",
+    "official_name": "KemperKip B.V.",
+    "source": "BAG",
+    "source:date": "2014-08-09",
+    "website": "https://kemperkip.com"
+  }
+},
+{
+  "type": "node",
+  "id": 3017772110,
+  "lat": 51.9100358,
+  "lon": 5.7469009,
+  "tags": {
+    "addr:city": "Herveld",
+    "addr:housenumber": "2",
+    "addr:postcode": "6674AR",
+    "addr:street": "Romeplein",
+    "alt_name": "Slachthuis Herveld",
+    "animal": "cow;pig",
+    "industrial": "slaughterhouse",
+    "name": "Diepeveen Herveld",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "office": "company",
+    "operator": "Diepeveen Herveld B.V.",
+    "phone": "+31 488 451460",
+    "product": "meat",
+    "source": "BAG",
+    "source:date": "2014-08-15",
+    "website": "https://www.slagerijdiepeveen.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 3018043417,
+  "lat": 51.9157399,
+  "lon": 5.6503677,
+  "tags": {
+    "addr:city": "Dodewaard",
+    "addr:housenumber": "8",
+    "addr:postcode": "6669MX",
+    "addr:street": "Voorenswei",
+    "animal": "lamb",
+    "description": "Slachthuis voor lammetjes.",
+    "industrial": "slaughterhouse",
+    "name": "Slachthuis Polderlam",
+    "office": "company",
+    "operator": "Polderlam Dodewaard B.V.",
+    "source": "BAG",
+    "source:date": "2014-08-15"
   }
 },
 {
@@ -504,17 +1897,6 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "FRIGORIFICO"
-  }
-},
-{
-  "type": "node",
-  "id": 3155446121,
-  "lat": 13.2889260,
-  "lon": -16.6580529,
-  "tags": {
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Abattoir"
   }
 },
 {
@@ -627,6 +2009,8 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Lester’s Butchering & Processing",
+    "phone": "+1 250 746-6507",
+    "shop": "butcher",
     "source": "CVRD",
     "website": "https://www.lestersbutchery.ca/"
   }
@@ -725,6 +2109,17 @@
 },
 {
   "type": "node",
+  "id": 4425976063,
+  "lat": -36.9007145,
+  "lon": -60.3543671,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Manga para animales"
+  }
+},
+{
+  "type": "node",
   "id": 4450041577,
   "lat": 38.4036266,
   "lon": -6.4490448,
@@ -757,6 +2152,28 @@
     "addr:street": "Via Giacomo Leopardi",
     "industrial": "slaughterhouse",
     "name": "Ex Mattatoio Burcei"
+  }
+},
+{
+  "type": "node",
+  "id": 4663427905,
+  "lat": 52.3279516,
+  "lon": 6.2875310,
+  "tags": {
+    "addr:city": "Heeten",
+    "addr:housenumber": "1",
+    "addr:postcode": "8111CW",
+    "addr:street": "IJzerweg",
+    "animal": "cow",
+    "description": "Slachthuis voor koeien",
+    "industrial": "slaughterhouse",
+    "name": "Hutten beef",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "product": "meat",
+    "source": "BAG",
+    "source:date": "2017-02-04",
+    "website": "https://www.huttenbeef.com"
   }
 },
 {
@@ -828,9 +2245,60 @@
   "lat": 51.9356404,
   "lon": 4.4165432,
   "tags": {
+    "addr:city": "Rotterdam",
+    "addr:housenumber": "201",
+    "addr:postcode": "3044HH",
+    "addr:street": "Groothandelsmarkt",
+    "industrial": "slaughterhouse",
+    "name": "Goedegebuur",
+    "office": "company",
+    "phone": "+31 10 2452600",
+    "source": "BAG",
+    "source:date": "2017-06-08",
+    "website": "https://goedegebuur.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 4886442791,
+  "lat": 52.1780805,
+  "lon": 5.9764329,
+  "tags": {
+    "addr:city": "Apeldoorn",
+    "addr:housenumber": "100",
+    "addr:postcode": "7333NP",
+    "addr:street": "Laan van Malkenschoten",
+    "animal": "calf",
+    "description": "slachthuis",
+    "industrial": "slaughterhouse",
+    "name": "Ekro",
+    "nvwa_toezicht": "permanent",
+    "office": "company",
+    "official_name": "Ekro B.V.",
+    "operator": "VanDrie Group",
+    "phone": "+31 55 549 2192",
+    "source": "BAG",
+    "source:date": "2017-05-08",
+    "website": "https://www.ekro.nl"
+  }
+},
+{
+  "type": "node",
+  "id": 4889180863,
+  "lat": 53.1666073,
+  "lon": 6.8680439,
+  "tags": {
+    "addr:city": "Zuidbroek",
+    "addr:housenumber": "12",
+    "addr:postcode": "9636HT",
+    "addr:street": "Europaweg",
     "industrial": "slaughterhouse",
     "landuse": "industrial",
-    "name": "Goedegebuur"
+    "name": "Slachthuis Zuidbroek",
+    "office": "company",
+    "phone": "+31 598 450 488",
+    "source": "BAG",
+    "source:date": "2017-06-01"
   }
 },
 {
@@ -871,8 +2339,8 @@
     "addr:postcode": "4214KA",
     "addr:street": "Gaanweg",
     "industrial": "slaughterhouse",
-    "landuse": "industrial",
     "name": "Kaldenberg",
+    "office": "company",
     "source": "BAG",
     "source:date": "2017-06-16"
   }
@@ -950,8 +2418,8 @@
     "addr:postcode": "2491BS",
     "addr:street": "Elbe",
     "industrial": "slaughterhouse",
-    "landuse": "industrial",
     "name": "Slobbe Meat Trading",
+    "office": "company",
     "source": "BAG",
     "source:date": "2017-11-08",
     "website": "https://slobbemeattrading.nl/"
@@ -1075,9 +2543,30 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Corral Filadelfia",
-    "opening_hours": "Mo-Fr 07:00-17:00, Sa 07:11:30",
+    "opening_hours": "Mo-Fr 07:00-17:00, Sa 07:00-11:30",
     "operator": "Cooperativa Fernheim Ltda.",
-    "phone": "+491418800"
+    "phone": "+595 491 418 800"
+  }
+},
+{
+  "type": "node",
+  "id": 5486476591,
+  "lat": 51.5740203,
+  "lon": 4.2902902,
+  "tags": {
+    "addr:city": "Steenbergen",
+    "addr:housenumber": "2a",
+    "addr:postcode": "4651PG",
+    "addr:street": "Drie Lindekensweg",
+    "animal": "chicken;duck;goat;lamb;pigeon;rabbit",
+    "diet:halal": "yes",
+    "industrial": "slaughterhouse",
+    "name": "Slachterij Vugts",
+    "office": "company",
+    "phone": "+31 167 530265",
+    "source": "BAG",
+    "source:date": "2018-03-08",
+    "website": "https://www.slachterijvugts.nl"
   }
 },
 {
@@ -1150,6 +2639,24 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Frango Assado (Geleto)"
+  }
+},
+{
+  "type": "node",
+  "id": 5640337694,
+  "lat": 52.5509437,
+  "lon": 6.6492233,
+  "tags": {
+    "addr:city": "Hardenberg",
+    "addr:housenumber": "4",
+    "addr:postcode": "7772TC",
+    "addr:street": "Zwedenweg",
+    "animal": "cow;pig",
+    "industrial": "slaughterhouse",
+    "name": "Slagerij G.J. Hoff B.V.",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "source": "BAG",
+    "source:date": "2018-05-24"
   }
 },
 {
@@ -1342,6 +2849,28 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Villadam"
+  }
+},
+{
+  "type": "node",
+  "id": 5908322487,
+  "lat": 52.4280351,
+  "lon": 4.8793592,
+  "tags": {
+    "addr:city": "Oostzaan",
+    "addr:housenumber": "15",
+    "addr:postcode": "1511MA",
+    "addr:street": "Westeinde",
+    "animal": "chicken;game;wild",
+    "industrial": "slaughterhouse",
+    "name": "Cor Voet",
+    "nvwa_toezicht": "middelgroot_slachthuis",
+    "office": "company",
+    "official_name": "Cor Voet B.V.",
+    "phone": "+31 75 6841375",
+    "source": "BAG",
+    "source:date": "2018-09-15",
+    "website": "https://corvoet.nl"
   }
 },
 {
@@ -1559,6 +3088,28 @@
 },
 {
   "type": "node",
+  "id": 6218050713,
+  "lat": 51.7468948,
+  "lon": 5.3604904,
+  "tags": {
+    "addr:city": "'s-Hertogenbosch",
+    "addr:housenumber": "8",
+    "addr:postcode": "5236BC",
+    "addr:street": "Hustenweg",
+    "animal": "pig",
+    "description": "Slachthuis voor varkens.",
+    "email": "info@vvb-savelkouls.nl",
+    "industrial": "slaughterhouse",
+    "name": "Vers Vleesboerderij Savelkouls",
+    "opening_hours": "Th-Fr 11:00-18:00, Sa 09:00-13:30",
+    "opening_hours:url": "https://vvb-savelkouls.nl/contact/#openingstijden",
+    "phone": "+31 73 644 6161",
+    "shop": "butcher",
+    "website": "https://vvb-savelkouls.nl/"
+  }
+},
+{
+  "type": "node",
   "id": 6219768609,
   "lat": -28.3711245,
   "lon": -51.6444979,
@@ -1757,6 +3308,27 @@
 },
 {
   "type": "node",
+  "id": 6418527064,
+  "lat": 51.9333077,
+  "lon": 6.0918971,
+  "tags": {
+    "addr:city": "Zevenaar",
+    "addr:housenumber": "1",
+    "addr:postcode": "6902PV",
+    "addr:street": "Celsiusstraat",
+    "email": "info@schippervleeswaren.nl",
+    "fax": "+31 316 525 797",
+    "industrial": "slaughterhouse",
+    "name": "Schipper Vleeswaren",
+    "office": "company",
+    "phone": "+31 316 333 833",
+    "source": "BAG",
+    "source:date": "2019-04-20",
+    "website": "https://www.schippervleeswaren.nl"
+  }
+},
+{
+  "type": "node",
   "id": 6423979134,
   "lat": 40.9078231,
   "lon": 29.3034125,
@@ -1793,6 +3365,27 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Meat Store"
+  }
+},
+{
+  "type": "node",
+  "id": 6441304280,
+  "lat": 52.4537183,
+  "lon": 6.4147253,
+  "tags": {
+    "addr:city": "Lemele",
+    "addr:housenumber": "16",
+    "addr:postcode": "8148PW",
+    "addr:street": "Wethouder Imminkstraat",
+    "animal": "cow;lamb;pig;sheep",
+    "description": "Slachthuis voor koeien, varkens en lammetjes",
+    "industrial": "slaughterhouse",
+    "name": "Slagerij Kouwen",
+    "office": "company",
+    "product": "meat",
+    "shop": "butcher",
+    "source": "BAG",
+    "source:date": "2019-05-01"
   }
 },
 {
@@ -2268,15 +3861,14 @@
 {
   "type": "node",
   "id": 6814773716,
-  "lat": 51.0671925,
-  "lon": 3.0911639,
+  "lat": 51.0675768,
+  "lon": 3.0912685,
   "tags": {
     "addr:city": "Torhout",
     "addr:housenumber": "7",
     "addr:postcode": "8820",
     "addr:street": "Vredelaan",
     "industrial": "slaughterhouse",
-    "landuse": "industrial",
     "name": "Van Hoornweder",
     "operator": "Van Hoornweder"
   }
@@ -2566,14 +4158,15 @@
     "addr:housenumber": "29",
     "addr:postcode": "7325WC",
     "addr:street": "Ecofactorij",
-    "email": "info@ameco.eu",
+    "animal": "calf;cow",
+    "branch": "Apeldoorn",
     "industrial": "slaughterhouse",
     "name": "Ameco",
+    "nvwa_toezicht": "permanent",
     "office": "company",
-    "phone": "+31 20 686 7171",
     "source": "BAG",
     "source:date": "2020-01-21",
-    "website": "https://www.amsterdammeatcompany.nl/"
+    "website": "https://www.amecomeat.com"
   }
 },
 {
@@ -2911,8 +4504,8 @@
 {
   "type": "node",
   "id": 7467464924,
-  "lat": 8.5200895,
-  "lon": 76.9449469,
+  "lat": 8.5200984,
+  "lon": 76.9449309,
   "tags": {
     "industrial": "slaughterhouse",
     "landuse": "industrial",
@@ -3280,14 +4873,12 @@
   "lat": 50.5985731,
   "lon": 18.5070505,
   "tags": {
-    "addr:city": "Żędowice",
-    "addr:housenumber": "3",
-    "addr:postcode": "47-120",
-    "addr:street": "Ziai",
     "email": "ubojniaprus@gmail.com",
     "industrial": "slaughterhouse",
+    "man_made": "works",
     "name": "Ubojnia drobiu Prus",
     "phone": "+48 604 229 882",
+    "product": "meat",
     "website": "https://www.ubojniaprus.pl"
   }
 },
@@ -3855,19 +5446,6 @@
 },
 {
   "type": "node",
-  "id": 8917137771,
-  "lat": 54.7915380,
-  "lon": 11.8048377,
-  "tags": {
-    "fvst:navnelbnr": "567453",
-    "industrial": "slaughterhouse",
-    "name": "Søren Petersen",
-    "ref:DK:cvr": "18605139",
-    "ref:DK:cvr:pnummer": "1003496770"
-  }
-},
-{
-  "type": "node",
   "id": 8917362359,
   "lat": 15.3565541,
   "lon": -91.4653554,
@@ -4399,6 +5977,23 @@
 },
 {
   "type": "node",
+  "id": 9889816878,
+  "lat": 52.0867367,
+  "lon": 4.7976983,
+  "tags": {
+    "addr:city": "Nieuwerbrug aan den Rijn",
+    "addr:housenumber": "19a",
+    "addr:postcode": "2415BB",
+    "addr:street": "Weijland",
+    "industrial": "slaughterhouse",
+    "name": "Slachthuis A.J. de Wit",
+    "nvwa_toezicht": "klein_slachthuis",
+    "source": "BAG",
+    "source:date": "2022-07-15"
+  }
+},
+{
+  "type": "node",
   "id": 9895395242,
   "lat": 6.1005184,
   "lon": 0.1282722,
@@ -4490,7 +6085,8 @@
   "tags": {
     "industrial": "slaughterhouse",
     "landuse": "industrial",
-    "name": "Abattoir"
+    "name": "Abattoir",
+    "name:fr": "Abattoir"
   }
 },
 {
@@ -4810,7 +6406,7 @@
     "industrial": "slaughterhouse",
     "man_made": "works",
     "name": "Frigorífico Flach",
-    "phone": "+55-49-3632-1547",
+    "phone": "+55 49 3632 1547",
     "product": "beef"
   }
 },
@@ -4941,7 +6537,7 @@
   "tags": {
     "industrial": "slaughterhouse",
     "landuse": "industrial",
-    "name": "Abattoir Municipale de Pézenas"
+    "name": "Abattoir Municipal de Pézenas"
   }
 },
 {
@@ -5284,7 +6880,7 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Frigorifico del Sur",
-    "phone": "+591-3-3231075"
+    "phone": "+591 3 3231075"
   }
 },
 {
@@ -5541,7 +7137,7 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Poca Frigorífico",
-    "phone": "(54) 3352-1526",
+    "phone": "+55 54 3352 1526",
     "website": "https://www.frigorificopoca.com.br/"
   }
 },
@@ -6206,6 +7802,50 @@
 },
 {
   "type": "node",
+  "id": 12465394448,
+  "lat": 44.5804368,
+  "lon": 2.0834330,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Greffeuille Aveyron"
+  }
+},
+{
+  "type": "node",
+  "id": 12465409070,
+  "lat": 44.5796229,
+  "lon": 2.0825608,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "NUTERGIA"
+  }
+},
+{
+  "type": "node",
+  "id": 12465412199,
+  "lat": 44.5808496,
+  "lon": 2.0831328,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Abattoir de Capdenac CAPS"
+  }
+},
+{
+  "type": "node",
+  "id": 12465419217,
+  "lat": 44.5802880,
+  "lon": 2.0829994,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Fipso"
+  }
+},
+{
+  "type": "node",
   "id": 12466534494,
   "lat": 53.9348354,
   "lon": 18.3321197,
@@ -6259,17 +7899,6 @@
     "man_made": "works",
     "name": "Exceldor",
     "product": "food;chicken"
-  }
-},
-{
-  "type": "node",
-  "id": 12587121204,
-  "lat": 34.6459571,
-  "lon": 133.9328691,
-  "tags": {
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "man_made": "works"
   }
 },
 {
@@ -6404,13 +8033,12 @@
   "lat": 20.4266811,
   "lon": -103.7204956,
   "tags": {
-    "addr:housenumber": "0.0 SN",
-    "addr:street": "FEDERAL LIBRE 80 GUADALAJARA - BARRA DE NAVIDAD KILOMETRO 63",
+    "addr:street": "Carretera Entronque Santa Cruz - Melaque",
     "email": "INGRESOSYEGRESOS@VILLACORONA.GOB.MX",
     "industrial": "slaughterhouse",
-    "name": "RASTRO MUNICIPAL VILLA CORONA",
+    "name": "Rastro Municipal Villa Corona",
     "operator": "H AYUNTAMIENTO CONSTITUCIONAL DE VILLA CORONA",
-    "website": "WWW.VILLACORONA.GOB.MX"
+    "website": "https://www.villacorona.gob.mx"
   }
 },
 {
@@ -6481,24 +8109,6 @@
 },
 {
   "type": "node",
-  "id": 12840150849,
-  "lat": 8.5748696,
-  "lon": 123.3841422,
-  "tags": {
-    "addr:city": "Dipolog City",
-    "addr:district": "Lugdungan",
-    "addr:neighbourhood": "Balintawak",
-    "addr:postcode": "7100",
-    "addr:province": "Zamboanga del Norte",
-    "addr:street": "Pangadlaw Road",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Dipolog City AA Slaughterhouse",
-    "operator": "City Government of Dipolog"
-  }
-},
-{
-  "type": "node",
   "id": 12847740428,
   "lat": 7.7086659,
   "lon": -72.3560608,
@@ -6554,7 +8164,7 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Masarstwo Przewoźny",
-    "opening_hours": "4:00-12:00"
+    "opening_hours": "04:00-12:00"
   }
 },
 {
@@ -6802,7 +8412,7 @@
     "addr:street": "Rudolf-Diesel-Straße",
     "industrial": "slaughterhouse",
     "landuse": "industrial",
-    "name": "Vion Beef B.V.",
+    "name": "ABP GmbH",
     "phone": "+4982415030",
     "website": "https://www.vionfoodgroup.com/de/locaties/vion-beef-b-v"
   }
@@ -6833,7 +8443,7 @@
     "name": "Lihatukku Veijo Votkin Oy",
     "office": "company",
     "operator": "Lihatukku Veijo Votkin Oy",
-    "phone": "(09) 774 33 44",
+    "phone": "+358 9 7743344",
     "website": "https://www.votkin.fi/"
   }
 },
@@ -6969,17 +8579,6 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Ubojnia"
-  }
-},
-{
-  "type": "node",
-  "id": 13325924069,
-  "lat": 44.2995521,
-  "lon": 28.5536083,
-  "tags": {
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "GEPETO"
   }
 },
 {
@@ -7382,10 +8981,874 @@
   }
 },
 {
+  "type": "node",
+  "id": 13917970037,
+  "lat": 19.5807311,
+  "lon": 75.6312066,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "node",
+  "id": 13922673721,
+  "lat": -6.8438703,
+  "lon": 39.2228100,
+  "tags": {
+    "addr:city": "Dar es Salaam",
+    "addr:place": "Butiama",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Vingunguti Abattoir",
+    "opening_hours": "24/7",
+    "operator": "Dar es Salaam City Council"
+  }
+},
+{
+  "type": "node",
+  "id": 13923253027,
+  "lat": 43.9780146,
+  "lon": 1.3223265,
+  "tags": {
+    "addr:city": "Montauban",
+    "addr:housenumber": "855",
+    "addr:postcode": "82000",
+    "addr:street": "Avenue d'Italie",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "AYMARD SAS"
+  }
+},
+{
+  "type": "node",
+  "id": 13923254977,
+  "lat": 39.6749944,
+  "lon": -31.1136314,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Casa de Matança da Ilha do Corvo"
+  }
+},
+{
+  "type": "node",
+  "id": 13936578907,
+  "lat": 48.3017329,
+  "lon": -4.1768183,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "name": "Abbatoir intercommunal du Faou",
+    "name:br": "Lazhti etrekumunel ar Faou"
+  }
+},
+{
+  "type": "node",
+  "id": 13953913449,
+  "lat": 46.5099121,
+  "lon": 39.0587801,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "node",
+  "id": 13964764353,
+  "lat": 1.9275411,
+  "lon": 30.0476423,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "name": "Abattoir"
+  }
+},
+{
+  "type": "node",
+  "id": 13975631469,
+  "lat": 13.7275784,
+  "lon": -89.3719450,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "EX RASTRO MPAL."
+  }
+},
+{
+  "type": "node",
+  "id": 14019536804,
+  "lat": 40.1640089,
+  "lon": -3.6676254,
+  "tags": {
+    "addr:city": "Valdemoro",
+    "addr:housenumber": "NAVE 8",
+    "addr:postcode": "28341",
+    "addr:street": "C. Juan de la Cierva, 1, Nave 8, 28341 Valdemoro, Madrid",
+    "contact:whatsapp": "+34660886392",
+    "email": "pedidosbravo@outlook.com",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Distribuidor Bravo Avícola",
+    "opening_hours": "24/7",
+    "operator": "Avícola",
+    "phone": "+34660886392",
+    "website": "https://distribuidor-bravo-avicola-s-l.sumupstore.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14019536805,
+  "lat": 40.1922319,
+  "lon": -3.6738958,
+  "tags": {
+    "addr:city": "VALDEMORO",
+    "addr:housenumber": "1",
+    "addr:postcode": "28341",
+    "addr:street": "C. Matadero, 1, 28341 Valdemoro, Madrid",
+    "email": "bravocarne@outook.com",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "mobile": "+34 640 96 92 99",
+    "name": "BRAVOCARNE ALIMENTACION S.L",
+    "opening_hours": "24/7",
+    "operator": "CARNICERIA",
+    "website": "https://bravocarne-alimentacion-s-l.sumupstore.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14026298043,
+  "lat": -7.7790621,
+  "lon": 35.6802541,
+  "tags": {
+    "addr:city": "Iringa",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Machinjioni Mwangata"
+  }
+},
+{
+  "type": "node",
+  "id": 14049635074,
+  "lat": -7.7675305,
+  "lon": 35.6520474,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Machinjio ya Ngelewala"
+  }
+},
+{
+  "type": "node",
+  "id": 14079053273,
+  "lat": 52.7825863,
+  "lon": -1.0429867,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "name": "Foyle Food Group",
+    "phone": "+44 15 0988 1583",
+    "website": "https://www.foylefoodgroup.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14092942403,
+  "lat": -22.3516896,
+  "lon": 17.0329748,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Kitai Abattoir"
+  }
+},
+{
+  "type": "node",
+  "id": 14102375624,
+  "lat": -19.7562049,
+  "lon": -47.3972092,
+  "tags": {
+    "addr:city": "SACRAMENTO",
+    "addr:postcode": "38190-000",
+    "addr:street": "ESTRADA DA PONTE DE CIMENTO",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "FAZENDA PALESTESTINA - DR THIAGO",
+    "opening_hours": "05:00 - 18:00",
+    "operator": "DR THIAGO",
+    "phone": "+5534991123571",
+    "place": "farm",
+    "source": "IBGE 3156908"
+  }
+},
+{
+  "type": "node",
+  "id": 14127402763,
+  "lat": -22.2825941,
+  "lon": -42.5315415,
+  "tags": {
+    "addr:street": "Praça Dermerval Barbosa Moreira",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Açougue Garrotão"
+  }
+},
+{
+  "type": "node",
+  "id": 14134113503,
+  "lat": -25.3886735,
+  "lon": -54.2799067,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Frigorífico Friella"
+  }
+},
+{
+  "type": "node",
+  "id": 14134356939,
+  "lat": 33.0778659,
+  "lon": 50.9899519,
+  "tags": {
+    "addr:city": "دهق",
+    "check_date": "2026-08-30",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "گاوداری ابراهیم کلانتری دهق",
+    "name:en": "Ebrahim Kalantari Dehagh cattle farm"
+  }
+},
+{
+  "type": "node",
+  "id": 14134382727,
+  "lat": 33.0709961,
+  "lon": 50.9994496,
+  "tags": {
+    "addr:city": "دهق",
+    "check_date": "2026-08-30",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "loc_name": "حَج دهقان",
+    "loc_name:en": "Haj Dehghan",
+    "name": "مرغداری حاج دهقان دهق",
+    "name:en": "Haj Dehghan Poultry Farm Dehagh"
+  }
+},
+{
+  "type": "node",
+  "id": 14158603589,
+  "lat": -2.0472259,
+  "lon": -80.7194964,
+  "tags": {
+    "description": "Venta de lechones porcinos",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Granja Corazón"
+  }
+},
+{
+  "type": "node",
+  "id": 14165416846,
+  "lat": 49.8631944,
+  "lon": 13.7667601,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Jatka Zbiroh"
+  }
+},
+{
+  "type": "node",
+  "id": 14166788349,
+  "lat": 25.0390704,
+  "lon": 118.1086987,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "安溪官桥牲畜定点屠宰场"
+  }
+},
+{
+  "type": "node",
+  "id": 14170678304,
+  "lat": 52.8804344,
+  "lon": 40.5297740,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "ОАО Мичуринский мясоптицекомбинат"
+  }
+},
+{
+  "type": "node",
+  "id": 14184818098,
+  "lat": -22.4408383,
+  "lon": -41.8715506,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "node",
+  "id": 14196396472,
+  "lat": 39.7194484,
+  "lon": 39.4798393,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Canboğa Kesimhane"
+  }
+},
+{
+  "type": "node",
+  "id": 14208005810,
+  "lat": 48.2006378,
+  "lon": -3.8208875,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Socopa Viandes Châteauneuf-du-Faou",
+    "operator": "Groupe Bigard",
+    "ref:FR:SIRET": "50851378500180"
+  }
+},
+{
+  "type": "node",
+  "id": 14212152860,
+  "lat": 1.9219518,
+  "lon": 30.0543746,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "name": "Abattoir Akongo",
+    "name:fr": "Abattoir Akongo",
+    "source": "MSF",
+    "source:date": "2026-08"
+  }
+},
+{
+  "type": "node",
+  "id": 14212167622,
+  "lat": 1.9247438,
+  "lon": 30.0558874,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "name": "Abattoir de Poipo",
+    "name:fr": "Abattoir de Poipo",
+    "source": "MSF",
+    "source:date": "2026-08"
+  }
+},
+{
+  "type": "node",
+  "id": 14212640258,
+  "lat": 34.6581511,
+  "lon": 43.6516306,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "قصابة اللهيبي 3"
+  }
+},
+{
+  "type": "node",
+  "id": 14225426428,
+  "lat": 50.9791591,
+  "lon": -0.2806265,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Harry Hawkins & Partners"
+  }
+},
+{
+  "type": "node",
+  "id": 14229505456,
+  "lat": 50.4535103,
+  "lon": 8.7742788,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Landmetzgerei Weil"
+  }
+},
+{
+  "type": "node",
+  "id": 14233017878,
+  "lat": 9.9951197,
+  "lon": -84.1790572,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Matadero El Arreo"
+  }
+},
+{
+  "type": "node",
+  "id": 14246999041,
+  "lat": 35.4844788,
+  "lon": -89.7204804,
+  "tags": {
+    "addr:city": "Brighton",
+    "addr:housenumber": "711",
+    "addr:postcode": "38011",
+    "addr:state": "TN",
+    "addr:street": "E Woodlawn Ave",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Badr Halal Meat Processing",
+    "phone": "+1-901-475-1700",
+    "website": "https://badrhalalmeatllc.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14253377271,
+  "lat": -18.4911339,
+  "lon": -63.8359991,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Ex-matadero"
+  }
+},
+{
+  "type": "node",
+  "id": 14267145747,
+  "lat": 12.8556590,
+  "lon": 74.8396726,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "galaxy medicals;chicken shop",
+    "shop": "medical_supply"
+  }
+},
+{
+  "type": "node",
+  "id": 14307082642,
+  "lat": 36.5042250,
+  "lon": 47.9146153,
+  "tags": {
+    "addr:street": "زنجانماهنشان روستای دوزکند",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "دامداری محمدی",
+    "operator": "برادران محمدی"
+  }
+},
+{
+  "type": "node",
+  "id": 14309010050,
+  "lat": 52.1240590,
+  "lon": 6.9196955,
+  "tags": {
+    "addr:city": "Ahaus",
+    "addr:country": "DE",
+    "addr:housenumber": "40",
+    "addr:postcode": "48683",
+    "addr:street": "Alter Weg",
+    "contact:website": "https://baumeister-zerlegebetrieb.de/kontakt-ansprechpartner/",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Baumeister GmbH",
+    "website": "https://baumeister-zerlegebetrieb.de/"
+  }
+},
+{
+  "type": "node",
+  "id": 14320318609,
+  "lat": -3.8147926,
+  "lon": -70.5924165,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "FINCA ANCELMO"
+  }
+},
+{
+  "type": "node",
+  "id": 14339032888,
+  "lat": -30.0079360,
+  "lon": -52.8402930,
+  "tags": {
+    "IBGE:COD_UNICO_ENDERECO": "71975352",
+    "addr:city": "Cachoeira do Sul",
+    "addr:postcode": "96521-000",
+    "addr:street": "Estrada Cachoeira do Sul - Bexiga",
+    "check_date": "2022-12-31",
+    "description": "Abatedouro",
+    "industrial": "slaughterhouse",
+    "man_made": "works"
+  }
+},
+{
+  "type": "node",
+  "id": 14383933186,
+  "lat": 32.5816409,
+  "lon": -88.1830133,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Livingston Stockyard"
+  }
+},
+{
+  "type": "node",
+  "id": 14396020974,
+  "lat": 10.3484293,
+  "lon": -66.9888740,
+  "tags": {
+    "addr:street": "Carretera Carrizal - San Diego",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Matadero de Aves La Tropical"
+  }
+},
+{
+  "type": "node",
+  "id": 14406853175,
+  "lat": 10.4123360,
+  "lon": -73.5879381,
+  "tags": {
+    "addr:city": "Pueblo Bello, Cesar",
+    "addr:street": "Calle 9 # 6A - 98",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "mercado"
+  }
+},
+{
+  "type": "node",
+  "id": 14414014610,
+  "lat": -7.6760516,
+  "lon": -37.4576505,
+  "tags": {
+    "IBGE:COD_UNICO_ENDERECO": "98517065",
+    "addr:city": "Ingazeira",
+    "addr:housenumber": "41",
+    "addr:postcode": "56830-000",
+    "addr:street": "Praça Aristaque José de Veras",
+    "addr:suburb": "Centro",
+    "check_date": "2022-12-31",
+    "description": "Frigorífico",
+    "industrial": "slaughterhouse",
+    "man_made": "works"
+  }
+},
+{
+  "type": "node",
+  "id": 14414015120,
+  "lat": -7.6777810,
+  "lon": -37.4590435,
+  "tags": {
+    "IBGE:COD_UNICO_ENDERECO": "19128043",
+    "addr:city": "Ingazeira",
+    "addr:housenumber": "31",
+    "addr:postcode": "56830-000",
+    "addr:street": "Rua Albino Feitosa",
+    "addr:suburb": "Centro",
+    "check_date": "2022-12-31",
+    "industrial": "slaughterhouse",
+    "man_made": "works",
+    "name": "Frigorífico Ideal"
+  }
+},
+{
+  "type": "node",
+  "id": 14414153307,
+  "lat": -7.6766245,
+  "lon": -37.4581913,
+  "tags": {
+    "IBGE:COD_UNICO_ENDERECO": "19128297",
+    "addr:city": "Ingazeira",
+    "addr:housenumber": "38",
+    "addr:postcode": "56830-000",
+    "addr:street": "Rua Odilon Brito Galvão",
+    "addr:suburb": "Cohab",
+    "check_date": "2022-12-31",
+    "industrial": "slaughterhouse",
+    "man_made": "works",
+    "name": "Frigorífico Nossa Senhora Aparecida"
+  }
+},
+{
+  "type": "node",
+  "id": 14416228863,
+  "lat": 51.2054042,
+  "lon": 10.4756013,
+  "tags": {
+    "addr:city": "Mühlhausen/Thüringen",
+    "addr:housenumber": "27",
+    "addr:postcode": "99974",
+    "addr:street": "Thomas-Müntzer-Straße",
+    "contact:website": "https://schlachthof-muehlhausen.de/",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "man_made": "works",
+    "name": "Mühlhäuser Schlachthof",
+    "operator": "Mühlhäuser Fleisch GmbH",
+    "start_date": "1903"
+  }
+},
+{
+  "type": "node",
+  "id": 14420255854,
+  "lat": -7.3623752,
+  "lon": -37.3391748,
+  "tags": {
+    "IBGE:COD_UNICO_ENDERECO": "187088700",
+    "addr:city": "Brejinho",
+    "addr:postcode": "56740-000",
+    "addr:street": "Rua Expedito Ferreira de Carvalho",
+    "addr:suburb": "Lagoinha",
+    "check_date": "2022-12-31",
+    "description": "Frigorífico",
+    "industrial": "slaughterhouse",
+    "man_made": "works"
+  }
+},
+{
+  "type": "node",
+  "id": 14423815139,
+  "lat": -7.3426583,
+  "lon": -37.3010633,
+  "tags": {
+    "IBGE:COD_UNICO_ENDERECO": "218517034",
+    "addr:city": "Brejinho",
+    "addr:postcode": "56740-000",
+    "addr:street": "Estrada Videl Batinga do Tauá",
+    "addr:suburb": "Vila do Matadouro",
+    "check_date": "2022-12-31",
+    "description": "Matadouro Público",
+    "industrial": "slaughterhouse",
+    "man_made": "works"
+  }
+},
+{
+  "type": "node",
+  "id": 14423815143,
+  "lat": -7.3425700,
+  "lon": -37.3012201,
+  "tags": {
+    "IBGE:COD_UNICO_ENDERECO": "218517033",
+    "addr:city": "Brejinho",
+    "addr:postcode": "56740-000",
+    "addr:street": "Estrada Videl Batinga do Tauá",
+    "addr:suburb": "Vila do Matadouro",
+    "check_date": "2022-12-31",
+    "description": "Matadouro Público",
+    "industrial": "slaughterhouse",
+    "man_made": "works"
+  }
+},
+{
+  "type": "node",
+  "id": 14427021511,
+  "lat": -7.3478379,
+  "lon": -37.2836103,
+  "tags": {
+    "IBGE:COD_UNICO_ENDERECO": "19687420",
+    "addr:city": "Brejinho",
+    "addr:housenumber": "21",
+    "addr:postcode": "56740-000",
+    "addr:street": "Rua Antônio Alves de Lima",
+    "addr:suburb": "Centro",
+    "check_date": "2022-12-31",
+    "description": "Frigorífico",
+    "industrial": "slaughterhouse",
+    "man_made": "works"
+  }
+},
+{
+  "type": "node",
+  "id": 14427021865,
+  "lat": -7.3496542,
+  "lon": -37.2842562,
+  "tags": {
+    "IBGE:COD_UNICO_ENDERECO": "19577879",
+    "addr:city": "Brejinho",
+    "addr:housenumber": "14",
+    "addr:postcode": "56740-000",
+    "addr:street": "Rua João Nunes",
+    "addr:suburb": "Centro",
+    "check_date": "2022-12-31",
+    "industrial": "slaughterhouse",
+    "man_made": "works",
+    "name": "Frigorífico Braseiro"
+  }
+},
+{
+  "type": "node",
+  "id": 14427022050,
+  "lat": -7.3465471,
+  "lon": -37.2869352,
+  "tags": {
+    "IBGE:COD_UNICO_ENDERECO": "90148537",
+    "addr:city": "Brejinho",
+    "addr:housenumber": "1",
+    "addr:place": "Loteamento Antônio Alves de Lima",
+    "addr:postcode": "56740-000",
+    "addr:suburb": "Centro",
+    "check_date": "2022-12-31",
+    "description": "Frigorífico",
+    "industrial": "slaughterhouse",
+    "man_made": "works"
+  }
+},
+{
+  "type": "node",
+  "id": 14427022142,
+  "lat": -7.3487621,
+  "lon": -37.2874923,
+  "tags": {
+    "IBGE:COD_UNICO_ENDERECO": "19578137",
+    "addr:city": "Brejinho",
+    "addr:housenumber": "31",
+    "addr:postcode": "56740-000",
+    "addr:street": "Rua São Sebastião",
+    "addr:suburb": "Centro",
+    "check_date": "2022-12-31",
+    "description": "Frigorífico",
+    "industrial": "slaughterhouse",
+    "man_made": "works"
+  }
+},
+{
+  "type": "node",
+  "id": 14427022518,
+  "lat": -7.3482651,
+  "lon": -37.2873321,
+  "tags": {
+    "IBGE:COD_UNICO_ENDERECO": "90148951",
+    "addr:city": "Brejinho",
+    "addr:housenumber": "22",
+    "addr:postcode": "56740-000",
+    "addr:street": "Rua do Comércio",
+    "addr:suburb": "Centro",
+    "check_date": "2022-12-31",
+    "description": "Frigorífico",
+    "industrial": "slaughterhouse",
+    "man_made": "works"
+  }
+},
+{
+  "type": "node",
+  "id": 14427381467,
+  "lat": 50.9522532,
+  "lon": -118.7780579,
+  "tags": {
+    "addr:housenumber": "4350",
+    "addr:street": "Hickson Road",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Alpine Meats",
+    "opening_hours": "Th-Sa 09:00-16:00",
+    "phone": "+1-250-836-0075",
+    "website": "https://alpinemeats.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 14430033908,
+  "lat": 32.3641583,
+  "lon": 48.3442606,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "کشتارگاه صنعتی و پرورش بوقلمون اطمینان",
+    "operator": "کشتارگاه صنعتی و پرورش بوقلمون اطمینان",
+    "phone": "+989166430120"
+  }
+},
+{
+  "type": "node",
+  "id": 14453425306,
+  "lat": -6.1451544,
+  "lon": -36.8094857,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "node",
+  "id": 14491779942,
+  "lat": 33.6244220,
+  "lon": 46.4356729,
+  "tags": {
+    "addr:city": "شهر ایلام",
+    "addr:street": "وفـری عـین اللـهی",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "دام زنده عین‌اللهی",
+    "opening_hours": "باز",
+    "operator": "برادران عین‌اللهی"
+  }
+},
+{
+  "type": "node",
+  "id": 14501449466,
+  "lat": 36.8215361,
+  "lon": 34.6354985,
+  "tags": {
+    "addr:city": "Mersin",
+    "addr:district": "Akdeniz",
+    "addr:street": "5765. Sokak",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Fırat Yarka Tavukçuluk"
+  }
+},
+{
+  "type": "node",
+  "id": 14501774374,
+  "lat": 7.8957337,
+  "lon": 125.0013324,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "node",
+  "id": 14520297861,
+  "lat": 9.6920671,
+  "lon": 76.3364925,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "node",
+  "id": 14521127758,
+  "lat": 36.1596880,
+  "lon": 44.0242114,
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "مریشک فرۆش"
+  }
+},
+{
+  "type": "way",
+  "id": 6320608,
+  "center": {
+    "lat": 53.1829157,
+    "lon": 6.2484972
+  },
+  "tags": {
+    "animal": "chicken",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Storteboom Food Group",
+    "nvwa_toezicht": "permanent"
+  }
+},
+{
   "type": "way",
   "id": 23065720,
   "center": {
-    "lat": 51.6018173,
+    "lat": 51.6018139,
     "lon": 7.1997428
   },
   "tags": {
@@ -7516,20 +9979,6 @@
 },
 {
   "type": "way",
-  "id": 41319652,
-  "center": {
-    "lat": 31.2747221,
-    "lon": 34.2994704
-  },
-  "tags": {
-    "industrial": "slaughterhouse",
-    "name": "Saleem Afana Sons Co. for Meat",
-    "name:ar": "شركة ابناء سليم عفانة للحوم والابقار",
-    "shop": "butcher"
-  }
-},
-{
-  "type": "way",
   "id": 42014783,
   "center": {
     "lat": 47.8956127,
@@ -7545,29 +9994,6 @@
     "name": "Jean Floc'h - Abattoir Bernard",
     "phone": "+33 2 97 61 66 00",
     "website": "https://www.jean-floch.com/fr/notre-groupe/nos-usines"
-  }
-},
-{
-  "type": "way",
-  "id": 44921900,
-  "center": {
-    "lat": 51.9565374,
-    "lon": 4.6177529
-  },
-  "tags": {
-    "building": "industrial",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "livestock": "cattle",
-    "name": "Slachterij Boer",
-    "operator": "T. Boer en Zonen B.V.",
-    "product": "meat",
-    "ref:bag": "1892100000633087",
-    "source": "BAG",
-    "source:date": "2025-01-03",
-    "start_date": "1973",
-    "website": "https://www.boer.com/en/"
   }
 },
 {
@@ -7624,7 +10050,8 @@
     "name": "上水屠房 Sheung Shui Slaughterhouse",
     "name:en": "Sheung Shui Slaughterhouse",
     "name:zh": "上水屠房",
-    "product": "meat"
+    "product": "meat",
+    "wikidata": "Q7495689"
   }
 },
 {
@@ -7719,6 +10146,31 @@
     "landuse": "industrial",
     "name": "Abattoir de Porto-Vecchio",
     "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010"
+  }
+},
+{
+  "type": "way",
+  "id": 67404765,
+  "center": {
+    "lat": 48.3128913,
+    "lon": 14.3024258
+  },
+  "tags": {
+    "addr:city": "Linz",
+    "addr:country": "AT",
+    "addr:housenumber": "5",
+    "addr:postcode": "4020",
+    "addr:street": "Holzstraße",
+    "building": "industrial",
+    "description": "Rinderschlachtung, Rind- und Schweinezerlegung",
+    "email": "office@handlbauer.at",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "layer": "1",
+    "name": "Schlachthof Handlbauer",
+    "name:en": "Slaughterhouse Handlbauer",
+    "operator": "Herbert Handlbauer GmbH",
+    "phone": "+43 732 7658 0"
   }
 },
 {
@@ -7889,10 +10341,9 @@
     "addr:city": "Montluçon",
     "addr:housenumber": "18",
     "addr:street": "Rue Benoist d'Azy",
-    "building": "yes",
+    "building": "industrial",
     "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "ETABLISSEMENTS PUIGRENIER",
+    "name": "Etablissements Puigrenier",
     "source": "extraction vectorielle v1 cadastre-dgi-fr source : Direction Générale des Impôts - Cadas. Mise à jour : 2010"
   }
 },
@@ -7958,28 +10409,7 @@
     "addr:street": "Feldbauerschaft",
     "building": "yes",
     "industrial": "slaughterhouse",
-    "landuse": "industrial",
     "name": "Hidding"
-  }
-},
-{
-  "type": "way",
-  "id": 82522074,
-  "center": {
-    "lat": 45.5513244,
-    "lon": 3.7313572
-  },
-  "tags": {
-    "addr:housenumber": "32 bis",
-    "addr:street": "Avenue de la Dore",
-    "building": "yes",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Abattoir Municipal",
-    "operator:type": "public",
-    "owner": "Ville d'Ambert",
-    "product": "meat",
-    "source:building": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2010"
   }
 },
 {
@@ -8030,14 +10460,15 @@
   "type": "way",
   "id": 84739276,
   "center": {
-    "lat": 50.3347086,
-    "lon": 13.5420930
+    "lat": 50.3347019,
+    "lon": 13.5420982
   },
   "tags": {
     "building": "commercial",
     "building:levels": "1",
     "building:ruian:type": "10",
     "industrial": "slaughterhouse",
+    "landuse": "industrial",
     "ref:ruian:building": "151897395",
     "start_date": "2025-07-30"
   }
@@ -8088,6 +10519,20 @@
     "landuse": "industrial",
     "name": "М'ясокомбінат",
     "name:uk": "М'ясокомбінат"
+  }
+},
+{
+  "type": "way",
+  "id": 89635840,
+  "center": {
+    "lat": -38.0762340,
+    "lon": 145.1521387
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Gathercole's Meat Works",
+    "source": "Bing"
   }
 },
 {
@@ -8192,8 +10637,7 @@
   },
   "tags": {
     "building": "yes",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial"
+    "industrial": "slaughterhouse"
   }
 },
 {
@@ -8229,6 +10673,20 @@
     "operator": "Scotbeef Ltd",
     "source:addr": "fhrs opendata",
     "website": "http://scotbeef.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 96795934,
+  "center": {
+    "lat": 55.1126324,
+    "lon": 14.7025215
+  },
+  "tags": {
+    "animal": "pig",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Danish Crown"
   }
 },
 {
@@ -8323,6 +10781,19 @@
 },
 {
   "type": "way",
+  "id": 108166250,
+  "center": {
+    "lat": 41.1071707,
+    "lon": -7.9690354
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Matadouro Municipal de Resende"
+  }
+},
+{
+  "type": "way",
   "id": 108852244,
   "center": {
     "lat": 54.0728336,
@@ -8345,6 +10816,27 @@
     "name:en": "Abattoir of Guseinov",
     "official_name": "ИП Гусейнов Фаиг Гадим оглы",
     "start_date": "1990s"
+  }
+},
+{
+  "type": "way",
+  "id": 110380584,
+  "center": {
+    "lat": 48.3128467,
+    "lon": 14.3038555
+  },
+  "tags": {
+    "addr:city": "Linz",
+    "addr:country": "AT",
+    "addr:housenumber": "59",
+    "addr:postcode": "4020",
+    "addr:street": "Lederergasse",
+    "building": "industrial",
+    "description": "Werk Linz, Wurst- und Schinkenwaren",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Marcher Fleischwerke",
+    "website": "https://www.marcher.at/de-at/standorte/linz"
   }
 },
 {
@@ -8398,10 +10890,24 @@
 },
 {
   "type": "way",
+  "id": 115572026,
+  "center": {
+    "lat": 51.8142259,
+    "lon": 6.5677324
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
   "id": 115681047,
   "center": {
-    "lat": 49.6899258,
-    "lon": 8.5913549
+    "lat": 49.6899281,
+    "lon": 8.5913424
   },
   "tags": {
     "addr:city": "Bensheim",
@@ -8481,8 +10987,8 @@
   "type": "way",
   "id": 119791633,
   "center": {
-    "lat": 44.3919524,
-    "lon": 0.7333544
+    "lat": 44.3919499,
+    "lon": 0.7333648
   },
   "tags": {
     "building": "yes",
@@ -8692,7 +11198,6 @@
   },
   "tags": {
     "addr:city": "Creuzier-le-Vieux",
-    "addr:country": "FR",
     "addr:postcode": "03300",
     "addr:street": "Rue d'Allier",
     "building": "industrial",
@@ -8733,6 +11238,24 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Свинокомплексы «Орский бекон», «Мясопром»"
+  }
+},
+{
+  "type": "way",
+  "id": 136187423,
+  "center": {
+    "lat": 47.7346132,
+    "lon": 7.6725750
+  },
+  "tags": {
+    "addr:city": "Kandern",
+    "addr:country": "DE",
+    "addr:housenumber": "7",
+    "addr:postcode": "79400",
+    "addr:street": "Wässerleweg",
+    "building": "farm_auxiliary",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
   }
 },
 {
@@ -8827,6 +11350,7 @@
   "tags": {
     "building": "industrial",
     "industrial": "slaughterhouse",
+    "landuse": "industrial",
     "name": "Matadero Frilusa"
   }
 },
@@ -9065,8 +11589,8 @@
   "type": "way",
   "id": 163331030,
   "center": {
-    "lat": -34.6710141,
-    "lon": -58.8005616
+    "lat": -34.6709853,
+    "lon": -58.8005348
   },
   "tags": {
     "industrial": "slaughterhouse",
@@ -9254,7 +11778,7 @@
     "operator": "BRF S/A",
     "operator:type": "private",
     "ownership": "private",
-    "phone": "+55-49-3311-4000",
+    "phone": "+55 49 3311 4000",
     "product": "meat",
     "website": "https://www.brf-br.com/"
   }
@@ -9293,7 +11817,7 @@
     "old_name": "Coopercentral;Frigorífico Marafon",
     "operator": "Cooperativa Central Oeste Catarinense Ltda.",
     "operator:type": "cooperative",
-    "phone": "+55-49-3321-3000",
+    "phone": "+55 49 3321 3000",
     "website": "https://www.auroraalimentos.com.br"
   }
 },
@@ -9344,8 +11868,8 @@
   "type": "way",
   "id": 174142545,
   "center": {
-    "lat": 52.3343211,
-    "lon": 1.1327911
+    "lat": 52.3342508,
+    "lon": 1.1327860
   },
   "tags": {
     "addr:city": "Eye",
@@ -9420,8 +11944,8 @@
   "type": "way",
   "id": 182013711,
   "center": {
-    "lat": 49.9982603,
-    "lon": 20.4181711
+    "lat": 49.9982370,
+    "lon": 20.4181778
   },
   "tags": {
     "industrial": "slaughterhouse",
@@ -9509,7 +12033,7 @@
     "landuse": "industrial",
     "operator": "Cooperativa Central Aurora Alimentos",
     "owner": "Chapecó Companhia Industrial de Alimentos",
-    "phone": "+55-49-3353-8650"
+    "phone": "+55 49 3353 8650"
   }
 },
 {
@@ -9642,7 +12166,7 @@
   "id": 193482534,
   "center": {
     "lat": 52.8327344,
-    "lon": 8.1108101
+    "lon": 8.1107851
   },
   "tags": {
     "addr:city": "Emstek",
@@ -9695,26 +12219,6 @@
     "landuse": "industrial",
     "name": "San Miguel Slaughterhouse",
     "operator": "Bayan ng San Miguel, Lalawigan ng Bulacan"
-  }
-},
-{
-  "type": "way",
-  "id": 195196999,
-  "center": {
-    "lat": 53.1400525,
-    "lon": 7.0524877
-  },
-  "tags": {
-    "building": "industrial",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Slachthuis Winschoten",
-    "product": "meat",
-    "ref:bag": "1895100000002945",
-    "source": "BAG",
-    "source:date": "2024-10-13",
-    "start_date": "1928"
   }
 },
 {
@@ -9873,6 +12377,7 @@
   },
   "tags": {
     "building": "yes",
+    "building:levels": "1",
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "roof:colour": "#808797",
@@ -9992,6 +12497,20 @@
 },
 {
   "type": "way",
+  "id": 202523028,
+  "center": {
+    "lat": 38.7063961,
+    "lon": -27.0501686
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Matadouro da Ilha Terceira",
+    "operator": "Instituto de Alimentação e Mercados Agrícolas"
+  }
+},
+{
+  "type": "way",
   "id": 202787701,
   "center": {
     "lat": 45.3542525,
@@ -10056,7 +12575,7 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "GTFoods",
-    "phone": "+55-44-3218-3500",
+    "phone": "+55 44 3218 3500",
     "website": "https://www.gtfoods.com.br/"
   }
 },
@@ -10221,6 +12740,24 @@
     "landuse": "industrial",
     "name": "Abattoirs",
     "product": "meat"
+  }
+},
+{
+  "type": "way",
+  "id": 219606945,
+  "center": {
+    "lat": 55.8437266,
+    "lon": 12.1562976
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Harald Hansen Eftf I/S",
+    "phone": "+45 47 33 40 59",
+    "ref:DK:cvr": "26061733",
+    "ref:DK:cvr:pnummer": "1008467931",
+    "source": "Frederikssund Kommune (2013)"
   }
 },
 {
@@ -10491,6 +13028,27 @@
 },
 {
   "type": "way",
+  "id": 234242859,
+  "center": {
+    "lat": 45.4864992,
+    "lon": 10.7823122
+  },
+  "tags": {
+    "addr:city": "Pastrengo",
+    "addr:housenumber": "27/A",
+    "addr:postcode": "37012",
+    "addr:street": "Via Gardesana",
+    "building": "industrial",
+    "email": "info@oliviericarnispa.it",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Olivieri Carni",
+    "phone": "+39 045 7170300",
+    "website": "https://oliviericarnispa.it/it"
+  }
+},
+{
+  "type": "way",
   "id": 234785536,
   "center": {
     "lat": 55.4204684,
@@ -10622,20 +13180,6 @@
 },
 {
   "type": "way",
-  "id": 238806450,
-  "center": {
-    "lat": 43.5408977,
-    "lon": -8.1320844
-  },
-  "tags": {
-    "addr:housenumber": "371",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Matadero Cantalarrana"
-  }
-},
-{
-  "type": "way",
   "id": 239496590,
   "center": {
     "lat": 53.5952335,
@@ -10748,6 +13292,20 @@
 },
 {
   "type": "way",
+  "id": 245536201,
+  "center": {
+    "lat": 43.5410322,
+    "lon": -8.1321878
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Matadoiro de Cantalarrana",
+    "name:gl": "Matadoiro de Cantalarrana"
+  }
+},
+{
+  "type": "way",
   "id": 247761469,
   "center": {
     "lat": 11.2494493,
@@ -10830,6 +13388,20 @@
     "phone": "+33 3 84 52 06 07",
     "source": "cadastre-dgi-fr source : Direction Générale des Finances Publiques - Cadastre. Mise à jour : 2013",
     "website": "https://www.viande-nature-jura.fr"
+  }
+},
+{
+  "type": "way",
+  "id": 250491155,
+  "center": {
+    "lat": 12.0153042,
+    "lon": 24.8979005
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "مسلخ نيالا الالي الحديث"
   }
 },
 {
@@ -11067,89 +13639,6 @@
 },
 {
   "type": "way",
-  "id": 262907118,
-  "center": {
-    "lat": 52.1777734,
-    "lon": 5.9761537
-  },
-  "tags": {
-    "building": "industrial",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "livestock": "cattle",
-    "name": "Slachthuis Ekro",
-    "operator": "Ekro B.V.",
-    "product": "meat",
-    "ref:bag": "0200100000963091",
-    "source": "BAG",
-    "source:date": "2014-02-11",
-    "start_date": "1992"
-  }
-},
-{
-  "type": "way",
-  "id": 262907119,
-  "center": {
-    "lat": 52.1799764,
-    "lon": 5.9748719
-  },
-  "tags": {
-    "building": "yes",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "product": "meat",
-    "ref:bag": "0200100000085903",
-    "source": "BAG",
-    "source:date": "2014-02-11",
-    "start_date": "1991"
-  }
-},
-{
-  "type": "way",
-  "id": 262914069,
-  "center": {
-    "lat": 52.1855103,
-    "lon": 5.9864126
-  },
-  "tags": {
-    "building": "industrial",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Slachthuis ESA",
-    "product": "meat",
-    "ref:bag": "0200100000086385",
-    "source": "BAG",
-    "source:date": "2024-09-27",
-    "start_date": "1986"
-  }
-},
-{
-  "type": "way",
-  "id": 263429725,
-  "center": {
-    "lat": 51.9889755,
-    "lon": 6.5779864
-  },
-  "tags": {
-    "building": "industrial",
-    "description": "slachthuis varkens",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "livestock": "pigs",
-    "name": "Slachthuis Lichtenvoorde",
-    "product": "meat",
-    "ref:bag": "1586100000010422",
-    "source": "BAG",
-    "source:date": "2025-08-17",
-    "start_date": "1996",
-    "website": "https://pigarne.nl/"
-  }
-},
-{
-  "type": "way",
   "id": 263640526,
   "center": {
     "lat": 53.9299769,
@@ -11170,25 +13659,6 @@
 },
 {
   "type": "way",
-  "id": 263690303,
-  "center": {
-    "lat": 52.0504376,
-    "lon": 6.6235621
-  },
-  "tags": {
-    "building": "industrial",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "product": "meat",
-    "ref:bag": "1586100000022442",
-    "source": "BAG",
-    "source:date": "2014-02-11",
-    "start_date": "1990"
-  }
-},
-{
-  "type": "way",
   "id": 263981303,
   "center": {
     "lat": 50.8422607,
@@ -11200,26 +13670,6 @@
     "building": "yes",
     "fixme": "Shape is approximate—to be updated once UrbisAdm is updated",
     "industrial": "slaughterhouse"
-  }
-},
-{
-  "type": "way",
-  "id": 266383800,
-  "center": {
-    "lat": 52.1997686,
-    "lon": 5.5277465
-  },
-  "tags": {
-    "building": "industrial",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Slachterij Henk Worst B.V.",
-    "product": "meat",
-    "ref:bag": "0267100000006184",
-    "source": "BAG",
-    "source:date": "2014-02-11",
-    "start_date": "1924"
   }
 },
 {
@@ -11284,92 +13734,6 @@
 },
 {
   "type": "way",
-  "id": 268726585,
-  "center": {
-    "lat": 52.4537792,
-    "lon": 6.4147163
-  },
-  "tags": {
-    "building": "yes",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Slagerij Kouwen",
-    "product": "meat",
-    "ref:bag": "0175100000001390",
-    "source": "BAG",
-    "source:date": "2023-05-01",
-    "start_date": "1959"
-  }
-},
-{
-  "type": "way",
-  "id": 268779411,
-  "center": {
-    "lat": 51.7037735,
-    "lon": 5.2829649
-  },
-  "tags": {
-    "building": "industrial",
-    "description": "slachthuis kalf",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "livestock": "cattle",
-    "name": "Slachthuis Vitelco",
-    "operator": "Vitelco B.V.",
-    "product": "meat",
-    "ref:bag": "0796100000278585",
-    "source": "BAG",
-    "source:date": "2014-03-24",
-    "start_date": "1960",
-    "website": "https://www.vitelco.nl/nl"
-  }
-},
-{
-  "type": "way",
-  "id": 268978699,
-  "center": {
-    "lat": 53.2094834,
-    "lon": 6.6054762
-  },
-  "tags": {
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Kroon Vlees",
-    "product": "meat",
-    "ref:bag": "0014100010922283",
-    "source": "BAG",
-    "source:date": "2021-05-08",
-    "start_date": "1983",
-    "website": "https://www.kroonvlees.nl/"
-  }
-},
-{
-  "type": "way",
-  "id": 269058290,
-  "center": {
-    "lat": 52.2342816,
-    "lon": 6.0840790
-  },
-  "tags": {
-    "building": "industrial",
-    "description": "slachthuis runderen, kalveren, lammeren, kippen",
-    "industrial": "slaughterhouse",
-    "livestock": "cattle;sheep;chicken",
-    "man_made": "works",
-    "name": "Slachthuis Twello",
-    "operator": "Slachthuis Vee En Vleeshandel Mulder B.V.",
-    "product": "meat",
-    "ref:bag": "0285100000104483",
-    "source": "BAG",
-    "source:date": "2023-05-12",
-    "start_date": "1976",
-    "website": "https://www.muldervlees.nl/"
-  }
-},
-{
-  "type": "way",
   "id": 270368537,
   "center": {
     "lat": 49.9214700,
@@ -11385,50 +13749,6 @@
     "name": "SOCIETE D'ABATTAGE D'HIRSON",
     "operator": "SARL SABHIR",
     "source": "cadastre-dgi-fr source : Direction Générale des Finances Publiques - Cadastre. Mise à jour : 2014"
-  }
-},
-{
-  "type": "way",
-  "id": 270720493,
-  "center": {
-    "lat": 52.0015906,
-    "lon": 6.5210180
-  },
-  "tags": {
-    "building": "house",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Slachthuis Zieuwent",
-    "operator": "Firma H. Beerten en Zoon",
-    "product": "meat",
-    "ref:bag": "1586100000013140",
-    "source": "BAG",
-    "source:date": "2017-08-05",
-    "start_date": "1930"
-  }
-},
-{
-  "type": "way",
-  "id": 270942734,
-  "center": {
-    "lat": 51.3102505,
-    "lon": 3.3768832
-  },
-  "tags": {
-    "building": "industrial",
-    "description": "slachthuis runderen en schapen",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "livestock": "cattle;sheep",
-    "name": "Slachthuis Sluis",
-    "operator": "Fa. Gebrs. Gijzels",
-    "product": "meat",
-    "ref:bag": "1714100000737908",
-    "source": "BAG",
-    "source:date": "2020-08-22",
-    "start_date": "1940",
-    "website": "https://www.gijzels.nl/"
   }
 },
 {
@@ -11449,49 +13769,6 @@
 },
 {
   "type": "way",
-  "id": 272460306,
-  "center": {
-    "lat": 51.9333372,
-    "lon": 6.0918787
-  },
-  "tags": {
-    "building": "industrial",
-    "contact:email": "info@schippervleeswaren.nl",
-    "contact:fax": "+31 316 525 797",
-    "contact:phone": "+31 316 333 833",
-    "contact:website": "https://www.schippervleeswaren.nl/",
-    "industrial": "slaughterhouse",
-    "name": "Schipper Vleeswaren",
-    "ref:bag": "0299100000405589",
-    "source": "BAG",
-    "source:date": "2014-03-24",
-    "start_date": "1978"
-  }
-},
-{
-  "type": "way",
-  "id": 272604667,
-  "center": {
-    "lat": 53.1665042,
-    "lon": 6.8678654
-  },
-  "tags": {
-    "addr:city": "Zuidbroek",
-    "addr:housenumber": "12",
-    "addr:postcode": "9636HT",
-    "addr:street": "Europaweg",
-    "building": "industrial",
-    "industrial": "slaughterhouse",
-    "name": "Slachthuis Zuidbroek",
-    "phone": "+31 598 450 488",
-    "ref:bag": "1987100000002637",
-    "source": "BAG",
-    "source:date": "2025-01-18",
-    "start_date": "2003"
-  }
-},
-{
-  "type": "way",
   "id": 274007530,
   "center": {
     "lat": 61.7965504,
@@ -11508,69 +13785,6 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Delsbo Charkuteri AB"
-  }
-},
-{
-  "type": "way",
-  "id": 274403185,
-  "center": {
-    "lat": 51.5795006,
-    "lon": 5.3237464
-  },
-  "tags": {
-    "building": "industrial",
-    "description": "slachthuis varkens en runderen",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "livestock": "cattle;pigs",
-    "man_made": "works",
-    "name": "Slachthuis VION",
-    "operator": "VION Boxtel B.V.",
-    "product": "meat",
-    "ref:bag": "0757100001430106",
-    "source": "BAG",
-    "source:date": "2023-10-10",
-    "start_date": "1926",
-    "website": "https://www.vionfoodgroup.com/en"
-  }
-},
-{
-  "type": "way",
-  "id": 274870268,
-  "center": {
-    "lat": 51.8332058,
-    "lon": 4.9420165
-  },
-  "tags": {
-    "building": "industrial",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Slachthuis Westvoort",
-    "product": "meat",
-    "ref:bag": "0512100000047322",
-    "source": "BAG",
-    "source:date": "2023-09-23",
-    "start_date": "2003"
-  }
-},
-{
-  "type": "way",
-  "id": 275168157,
-  "center": {
-    "lat": 53.1822811,
-    "lon": 6.1819528
-  },
-  "tags": {
-    "building": "industrial",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "product": "meat",
-    "ref:bag": "0059100000826724",
-    "source": "BAG",
-    "source:date": "2014-03-24",
-    "start_date": "1978"
   }
 },
 {
@@ -11622,42 +13836,6 @@
 },
 {
   "type": "way",
-  "id": 276962849,
-  "center": {
-    "lat": 51.5909171,
-    "lon": 5.6163412
-  },
-  "tags": {
-    "building": "industrial",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Slachterij Erp",
-    "product": "meat",
-    "ref:bag": "0860100001401130",
-    "source": "BAG",
-    "source:date": "2014-03-24",
-    "start_date": "1979"
-  }
-},
-{
-  "type": "way",
-  "id": 277143502,
-  "center": {
-    "lat": 51.9322633,
-    "lon": 6.1407340
-  },
-  "tags": {
-    "building": "industrial",
-    "industrial": "slaughterhouse",
-    "ref:bag": "1955100000002802",
-    "source": "BAG",
-    "source:date": "2014-03-24",
-    "start_date": "1992"
-  }
-},
-{
-  "type": "way",
   "id": 278029614,
   "center": {
     "lat": 8.1825714,
@@ -11668,47 +13846,6 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Bislig City Abattoir"
-  }
-},
-{
-  "type": "way",
-  "id": 278172547,
-  "center": {
-    "lat": 52.2951569,
-    "lon": 6.9204031
-  },
-  "tags": {
-    "building": "office",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Slachthuis Beernink",
-    "product": "meat",
-    "ref:bag": "0173100000133239",
-    "source": "BAG",
-    "source:date": "2025-05-05",
-    "start_date": "2002"
-  }
-},
-{
-  "type": "way",
-  "id": 278173139,
-  "center": {
-    "lat": 52.2933070,
-    "lon": 6.9085962
-  },
-  "tags": {
-    "building": "industrial",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Slachthuis Oldenzaal",
-    "operator": "Vleesvee Integratie Twente B.V.",
-    "product": "meat",
-    "ref:bag": "0173100000144576",
-    "source": "BAG",
-    "source:date": "2025-05-05",
-    "start_date": "2002"
   }
 },
 {
@@ -11725,48 +13862,6 @@
     "description": "Свинарник",
     "industrial": "slaughterhouse",
     "landuse": "industrial"
-  }
-},
-{
-  "type": "way",
-  "id": 281291528,
-  "center": {
-    "lat": 51.3878282,
-    "lon": 5.7276029
-  },
-  "tags": {
-    "Beef": "Processing",
-    "Van": "Rooi",
-    "building": "yes",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Slachthuis Someren",
-    "product": "meat",
-    "ref:bag": "0847100000005393",
-    "source": "BAG",
-    "source:date": "2020-11-09",
-    "start_date": "1993"
-  }
-},
-{
-  "type": "way",
-  "id": 281323203,
-  "center": {
-    "lat": 51.3651137,
-    "lon": 5.8830143
-  },
-  "tags": {
-    "building": "house",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Slachthuis Neerkant",
-    "product": "meat",
-    "ref:bag": "0762100000017501",
-    "source": "BAG",
-    "source:date": "2020-07-22",
-    "start_date": "1952"
   }
 },
 {
@@ -11800,28 +13895,13 @@
     "addr:state": "NY",
     "addr:street": "Liverpool Street",
     "building": "retail",
+    "check_date": "2026-08-22",
     "height": "5.4",
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "F&D Live Poultry",
     "nycdoitt:bin": "4448830",
     "phone": "+1-718-526-0271"
-  }
-},
-{
-  "type": "way",
-  "id": 283345090,
-  "center": {
-    "lat": 51.4154834,
-    "lon": 5.7458493
-  },
-  "tags": {
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Slachthuis Henk van Kemenade",
-    "operator": "Slachthuis Henk van Kemenade B.V.",
-    "product": "meat"
   }
 },
 {
@@ -11839,76 +13919,17 @@
 },
 {
   "type": "way",
-  "id": 283952507,
-  "center": {
-    "lat": 52.2574123,
-    "lon": 4.9910621
-  },
-  "tags": {
-    "building": "apartments",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Slachthuis Baambrugge",
-    "operator": "Gebr. F.K. en G.F.H. Korver B.V",
-    "product": "meat",
-    "ref:bag": "0305100000000450",
-    "source": "BAG",
-    "source:date": "2014-05-24",
-    "start_date": "1920"
-  }
-},
-{
-  "type": "way",
   "id": 284163743,
   "center": {
-    "lat": 14.3641362,
-    "lon": 121.4786203
+    "lat": 14.3641063,
+    "lon": 121.4786378
   },
   "tags": {
     "building": "industrial",
     "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "layer": "1",
     "name": "Paete Slaughterhouse"
-  }
-},
-{
-  "type": "way",
-  "id": 284249890,
-  "center": {
-    "lat": 52.5442927,
-    "lon": 4.8206867
-  },
-  "tags": {
-    "building": "industrial",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Slachthuis Oost-Graftdijk",
-    "operator": "Abbatoir Noord-Holland B.V.",
-    "product": "meat",
-    "ref:bag": "0365100000000007",
-    "source": "BAG",
-    "source:date": "2014-05-25",
-    "start_date": "1996"
-  }
-},
-{
-  "type": "way",
-  "id": 284487373,
-  "center": {
-    "lat": 52.1501795,
-    "lon": 5.0222111
-  },
-  "tags": {
-    "description": "Slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Slachthuis Van der Horst",
-    "product": "meat",
-    "ref:bag": "0333100000012981",
-    "source": "BAG",
-    "source:date": "2014-05-26",
-    "start_date": "1978"
   }
 },
 {
@@ -11935,47 +13956,6 @@
 },
 {
   "type": "way",
-  "id": 285233853,
-  "center": {
-    "lat": 52.1605081,
-    "lon": 4.9949193
-  },
-  "tags": {
-    "building": "industrial",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "man_made": "works",
-    "name": "Slachthuis IMPS",
-    "product": "meat",
-    "ref:bag": "0311100000000107",
-    "source": "BAG",
-    "source:date": "2014-05-30",
-    "start_date": "1992"
-  }
-},
-{
-  "type": "way",
-  "id": 285769906,
-  "center": {
-    "lat": 52.4297670,
-    "lon": 4.8165454
-  },
-  "tags": {
-    "building": "industrial",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Slachthuis Zaandam",
-    "operator": "Slachthuis en Slagerij Yakhlaf B.V.",
-    "product": "meat",
-    "ref:bag": "0479100000082325",
-    "source": "BAG",
-    "source:date": "2014-06-01",
-    "start_date": "1995"
-  }
-},
-{
-  "type": "way",
   "id": 286086187,
   "center": {
     "lat": 51.8758237,
@@ -11985,29 +13965,6 @@
     "building": "industrial",
     "industrial": "slaughterhouse",
     "name": "Hülshorst Feinkost GmbH"
-  }
-},
-{
-  "type": "way",
-  "id": 286605999,
-  "center": {
-    "lat": 51.4479963,
-    "lon": 5.6994777
-  },
-  "tags": {
-    "building": "yes",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "livestock": "cattle;pigs",
-    "name": "Van Rooi",
-    "operator": "Van Rooi",
-    "product": "meat",
-    "ref:bag": "0794100000347331",
-    "source": "BAG",
-    "source:date": "2021-08-02",
-    "start_date": "2008",
-    "website": "https://www.vanrooi.com/nl/"
   }
 },
 {
@@ -12044,27 +14001,6 @@
     "product": "meat",
     "source": "Bing",
     "website": "http://www.lesabattoirsdusud.fr/"
-  }
-},
-{
-  "type": "way",
-  "id": 291611914,
-  "center": {
-    "lat": 53.1126356,
-    "lon": 6.0621293
-  },
-  "tags": {
-    "building": "retail",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Slachthuis Drachten",
-    "operator": "D. Feenstra en Zonen B.V.",
-    "product": "meat",
-    "ref:bag": "0090100000591521",
-    "source": "BAG",
-    "source:date": "2014-07-06",
-    "start_date": "1969"
   }
 },
 {
@@ -12436,6 +14372,27 @@
 },
 {
   "type": "way",
+  "id": 311712201,
+  "center": {
+    "lat": 37.1863396,
+    "lon": -120.4711423
+  },
+  "tags": {
+    "addr:city": "Merced",
+    "addr:housenumber": "970",
+    "addr:postcode": "95341",
+    "addr:state": "CA",
+    "addr:street": "East Sandy Mush Road",
+    "building": "industrial",
+    "description": "Packaging",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Yosemite Valley Beef Packing Co",
+    "website": "https://www.yvbeef.com/"
+  }
+},
+{
+  "type": "way",
   "id": 312891805,
   "center": {
     "lat": 52.1479662,
@@ -12726,6 +14683,26 @@
 },
 {
   "type": "way",
+  "id": 330578554,
+  "center": {
+    "lat": 38.2551814,
+    "lon": -85.7279243
+  },
+  "tags": {
+    "addr:city": "Louisville",
+    "addr:housenumber": "1200",
+    "addr:postcode": "40206",
+    "addr:state": "KY",
+    "addr:street": "Story Avenue",
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "lojic:bgnum": "227423",
+    "name": "JBS Swift & Co"
+  }
+},
+{
+  "type": "way",
   "id": 331029163,
   "center": {
     "lat": -43.8714227,
@@ -12850,7 +14827,7 @@
   "id": 334219311,
   "center": {
     "lat": 55.0505000,
-    "lon": -1.5754960
+    "lon": -1.5755127
   },
   "tags": {
     "industrial": "slaughterhouse",
@@ -12993,7 +14970,6 @@
     "addr:suburb": "Henderson",
     "building": "yes",
     "industrial": "slaughterhouse",
-    "landuse": "industrial",
     "name": "Tegel"
   }
 },
@@ -13059,7 +15035,7 @@
     "building": "yes",
     "industrial": "slaughterhouse",
     "landuse": "industrial",
-    "name": "TRADIVAL",
+    "name": "Tradival",
     "source": "cadastre-dgi-fr source : Direction Générale des Finances Publiques - Cadastre. Mise à jour : 2015"
   }
 },
@@ -13136,25 +15112,6 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Faccia Fratelli"
-  }
-},
-{
-  "type": "way",
-  "id": 358350547,
-  "center": {
-    "lat": 52.0117277,
-    "lon": 5.0643211
-  },
-  "tags": {
-    "building": "industrial",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "product": "meat",
-    "ref:bag": "0353100000018394",
-    "source": "BAG",
-    "source:date": "2015-07-03",
-    "start_date": "2006"
   }
 },
 {
@@ -13303,27 +15260,6 @@
 },
 {
   "type": "way",
-  "id": 369905873,
-  "center": {
-    "lat": 53.0404027,
-    "lon": 16.7701485
-  },
-  "tags": {
-    "addr:housenumber": "43",
-    "addr:place": "Chrustowo",
-    "addr:postcode": "64-850",
-    "email": "jbajons@vp.pl",
-    "fax": "+48672840113",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Ubojnia Drobiu w Chrustowie",
-    "phone": "+48501644860",
-    "source:addr": "ujscie.e-mapa.net",
-    "website": "http://www.ubojniadrobiu.com/"
-  }
-},
-{
-  "type": "way",
   "id": 370275626,
   "center": {
     "lat": -23.5528988,
@@ -13370,6 +15306,39 @@
     "landuse": "industrial",
     "name": "کشتارگاه صنعتی سهند بناب",
     "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 376320081,
+  "center": {
+    "lat": 7.9188944,
+    "lon": 125.3301770
+  },
+  "tags": {
+    "addr:barangay": "Halapitan",
+    "addr:city": "San Fernando",
+    "addr:postcode": "8711",
+    "addr:province": "Bukidnon",
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "man_made": "works",
+    "name": "Slaughter House"
+  }
+},
+{
+  "type": "way",
+  "id": 376609120,
+  "center": {
+    "lat": -35.7516641,
+    "lon": 174.3131598
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Pacific Gold",
+    "website": "https://www.pacificgold.nz"
   }
 },
 {
@@ -13434,19 +15403,6 @@
   "tags": {
     "industrial": "slaughterhouse",
     "landuse": "industrial"
-  }
-},
-{
-  "type": "way",
-  "id": 381878839,
-  "center": {
-    "lat": -45.8971945,
-    "lon": 170.4532504
-  },
-  "tags": {
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Abattoir"
   }
 },
 {
@@ -13609,7 +15565,6 @@
   },
   "tags": {
     "barrier": "wall",
-    "building": "yes",
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "کشتارگاه مرغ سخر"
@@ -13693,6 +15648,20 @@
 },
 {
   "type": "way",
+  "id": 401187709,
+  "center": {
+    "lat": -29.7436278,
+    "lon": -53.8155190
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Frigorífico Nova Estância"
+  }
+},
+{
+  "type": "way",
   "id": 402304633,
   "center": {
     "lat": 20.3902113,
@@ -13716,6 +15685,21 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Matadero Central"
+  }
+},
+{
+  "type": "way",
+  "id": 403850291,
+  "center": {
+    "lat": 56.9257152,
+    "lon": 12.3912022
+  },
+  "tags": {
+    "addr:housenumber": "103",
+    "addr:street": "Torsåsen",
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
   }
 },
 {
@@ -14007,6 +15991,38 @@
 },
 {
   "type": "way",
+  "id": 423067631,
+  "center": {
+    "lat": 56.8006083,
+    "lon": 9.4907767
+  },
+  "tags": {
+    "branch": "Aars",
+    "building": "yes",
+    "contact:linkedin": "https://www.linkedin.com/company/danpo-as",
+    "contact:website": "https://www.danpo.dk/",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Danpo",
+    "ref:DK:cvr": "31241316",
+    "ref:DK:cvr:pnummer": "1003031486"
+  }
+},
+{
+  "type": "way",
+  "id": 423884041,
+  "center": {
+    "lat": 44.2995981,
+    "lon": 28.5537133
+  },
+  "tags": {
+    "building": "industrial",
+    "industrial": "slaughterhouse",
+    "name": "GEPETO"
+  }
+},
+{
+  "type": "way",
   "id": 424870786,
   "center": {
     "lat": 22.2090642,
@@ -14184,10 +16200,9 @@
     "lon": 2.8503672
   },
   "tags": {
-    "building": "yes",
+    "building": "industrial",
     "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "SOCOPA VIANDES",
+    "name": "Socopa Viandes",
     "source": "cadastre-dgi-fr source : Direction Générale des Finances Publiques - Cadastre. Mise à jour : 2016"
   }
 },
@@ -14270,12 +16285,20 @@
     "lon": 5.3230048
   },
   "tags": {
-    "building": "yes",
-    "description": "Slachthuis voor varkens",
+    "alt_name": "VION Food Group",
+    "animal": "pig",
+    "description": "grootste slachthuis voor varkens in Nederland. Hier worden zo'n 90.000 varkens per week geslacht; in totaal 4,7 miljoen varkens per jaar.",
     "industrial": "slaughterhouse",
     "landuse": "industrial",
-    "name": "VION Food Group",
-    "wikipedia": "nl:Vion N.V."
+    "man_made": "works",
+    "name": "Vion",
+    "nvwa_toezicht": "permanent",
+    "official_name": "Vion Boxtel B.V.",
+    "operator": "Vion Food Group",
+    "operator:website": "https://www.vionfoodgroup.com",
+    "operator:wikidata": "Q495334",
+    "phone": "+31 88 9953555",
+    "website": "https://www.vionfoodgroup.com/nl/locaties/vion-boxtel-b-v"
   }
 },
 {
@@ -14301,13 +16324,25 @@
   "tags": {
     "addr:city": "Dolores",
     "addr:district": "Hinolaso",
+    "addr:place": "Purok 2",
     "addr:postcode": "6817",
     "addr:province": "Eastern Samar",
-    "addr:street": "Purok 02",
-    "building": "yes",
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Slaughterhouse"
+  }
+},
+{
+  "type": "way",
+  "id": 450413063,
+  "center": {
+    "lat": -51.6060125,
+    "lon": -69.2423376
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Frigorífico Faimali"
   }
 },
 {
@@ -14582,19 +16617,6 @@
 },
 {
   "type": "way",
-  "id": 461716057,
-  "center": {
-    "lat": 9.9954178,
-    "lon": -84.1793556
-  },
-  "tags": {
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Matadero El Arreo"
-  }
-},
-{
-  "type": "way",
   "id": 463267323,
   "center": {
     "lat": 35.5656107,
@@ -14693,8 +16715,8 @@
   "type": "way",
   "id": 468926756,
   "center": {
-    "lat": -27.8736281,
-    "lon": -50.4007309
+    "lat": -27.8733172,
+    "lon": -50.3999678
   },
   "tags": {
     "industrial": "slaughterhouse",
@@ -14756,27 +16778,6 @@
     "landuse": "industrial",
     "name": "Pilgrim's Pride",
     "operator": "Pilgrim's Pride"
-  }
-},
-{
-  "type": "way",
-  "id": 472110225,
-  "center": {
-    "lat": 52.3280661,
-    "lon": 6.2876195
-  },
-  "tags": {
-    "building": "industrial",
-    "description": "slachthuis runderen",
-    "industrial": "slaughterhouse",
-    "livestock": "cattle",
-    "name": "Hutten beef",
-    "product": "meat",
-    "ref:bag": "0177100000245419",
-    "source": "BAG",
-    "source:date": "2025-02-12",
-    "start_date": "2016",
-    "website": "https://www.huttenbeef.com/"
   }
 },
 {
@@ -14955,7 +16956,7 @@
     "is_in:country": "Colombia",
     "is_in:state": "Quindío",
     "landuse": "industrial",
-    "name": "Matadero Municipal de Armenia"
+    "name": "Frigocafé"
   }
 },
 {
@@ -15030,6 +17031,19 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Industrija mesa Ivanec"
+  }
+},
+{
+  "type": "way",
+  "id": 488443337,
+  "center": {
+    "lat": 49.6756922,
+    "lon": 21.4740499
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
   }
 },
 {
@@ -15292,6 +17306,20 @@
 },
 {
   "type": "way",
+  "id": 507918689,
+  "center": {
+    "lat": 42.0783854,
+    "lon": -7.7229729
+  },
+  "tags": {
+    "building": "industrial",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Moncho e Hijos"
+  }
+},
+{
+  "type": "way",
   "id": 510354029,
   "center": {
     "lat": 34.8331504,
@@ -15361,7 +17389,7 @@
     "name": "Eurofrig",
     "official_name": "Embutidos Finos Europa",
     "operator": "Frigorífico Europa Ltda",
-    "phone": "+55-49-3196-1152",
+    "phone": "+55 49 3196 1152",
     "product": "meat",
     "website": "https://eurofrig.com.br/"
   }
@@ -15384,8 +17412,8 @@
   "type": "way",
   "id": 514949460,
   "center": {
-    "lat": -23.3806693,
-    "lon": 150.5606091
+    "lat": -23.3806841,
+    "lon": 150.5606064
   },
   "tags": {
     "addr:postcode": "4701",
@@ -15821,8 +17849,8 @@
   "type": "way",
   "id": 544261886,
   "center": {
-    "lat": 17.9265250,
-    "lon": -88.6771750
+    "lat": 17.9264649,
+    "lon": -88.6771695
   },
   "tags": {
     "building": "yes",
@@ -15923,7 +17951,8 @@
   "tags": {
     "building": "industrial",
     "building:levels": "1",
-    "industrial": "slaughterhouse"
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
   }
 },
 {
@@ -15936,7 +17965,8 @@
   "tags": {
     "building": "industrial",
     "building:levels": "1",
-    "industrial": "slaughterhouse"
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
   }
 },
 {
@@ -15949,7 +17979,8 @@
   "tags": {
     "building": "industrial",
     "building:levels": "1",
-    "industrial": "slaughterhouse"
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
   }
 },
 {
@@ -15962,7 +17993,8 @@
   "tags": {
     "building": "industrial",
     "building:levels": "1",
-    "industrial": "slaughterhouse"
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
   }
 },
 {
@@ -15975,7 +18007,8 @@
   "tags": {
     "building": "industrial",
     "building:levels": "1",
-    "industrial": "slaughterhouse"
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
   }
 },
 {
@@ -16200,7 +18233,7 @@
   "id": 555465454,
   "center": {
     "lat": 44.3920262,
-    "lon": 0.7327953
+    "lon": 0.7330397
   },
   "tags": {
     "industrial": "slaughterhouse",
@@ -16271,7 +18304,7 @@
   "id": 556337080,
   "center": {
     "lat": 48.7036823,
-    "lon": 9.6413881
+    "lon": 9.6414009
   },
   "tags": {
     "addr:city": "Göppingen",
@@ -16317,6 +18350,21 @@
     "building": "yes",
     "industrial": "slaughterhouse",
     "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 557231296,
+  "center": {
+    "lat": 3.8189656,
+    "lon": 103.2898998
+  },
+  "tags": {
+    "building": "industrial",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "New Balok Poultry Industries",
+    "operator": "New Balok Poultry Industries Sdn Bhd"
   }
 },
 {
@@ -16435,9 +18483,11 @@
   },
   "tags": {
     "addr:city": "Leeds",
+    "addr:country": "GB",
     "addr:housenumber": "48",
     "addr:postcode": "LS15 8DY",
     "addr:street": "Marshall Street",
+    "addr:suburb": "Cross Gates",
     "building": "industrial",
     "industrial": "slaughterhouse",
     "shop": "vacant"
@@ -16543,8 +18593,8 @@
   "type": "way",
   "id": 565831835,
   "center": {
-    "lat": 47.1896000,
-    "lon": 21.4428921
+    "lat": 47.1895705,
+    "lon": 21.4428576
   },
   "tags": {
     "industrial": "slaughterhouse",
@@ -16910,6 +18960,19 @@
   "tags": {
     "industrial": "slaughterhouse",
     "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 581651197,
+  "center": {
+    "lat": 40.5645573,
+    "lon": -86.6492444
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Indiana Packers"
   }
 },
 {
@@ -17821,7 +19884,7 @@
     "operator": "Cooperativa Central Aurora Alimentos",
     "operator:short": "Aurora Coop",
     "operator:type": "cooperative",
-    "phone": "+55-49-3631-0800",
+    "phone": "+55 49 3631 0800",
     "product": "meat",
     "website": "https://www.auroraalimentos.com.br"
   }
@@ -18049,6 +20112,19 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "NovaFrigsa, S.A."
+  }
+},
+{
+  "type": "way",
+  "id": 617020274,
+  "center": {
+    "lat": 10.0018468,
+    "lon": -84.2287203
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Coopemontecillos R.L."
   }
 },
 {
@@ -18334,6 +20410,19 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Geimeindeschlachthof"
+  }
+},
+{
+  "type": "way",
+  "id": 638560326,
+  "center": {
+    "lat": 31.2252602,
+    "lon": -85.3630810
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Wayne Farms"
   }
 },
 {
@@ -18779,7 +20868,6 @@
     "addr:city": "Guelph",
     "addr:housenumber": "165",
     "addr:postcode": "N1E 6N1",
-    "addr:province": "ON",
     "addr:street": "Dunlop Drive",
     "building": "yes",
     "industrial": "slaughterhouse",
@@ -18812,6 +20900,7 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Abattoir de Ain Berda",
+    "name:fr": "Abattoir de Ain Berda",
     "operator": "Municipalité de Ain Berda"
   }
 },
@@ -19030,6 +21119,19 @@
     "landuse": "industrial",
     "name": "Espuña",
     "operator": "Espuña SRL"
+  }
+},
+{
+  "type": "way",
+  "id": 670716214,
+  "center": {
+    "lat": 40.8136725,
+    "lon": 35.6434099
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Yurt Et Mezbhane"
   }
 },
 {
@@ -19555,6 +21657,21 @@
 },
 {
   "type": "way",
+  "id": 682311158,
+  "center": {
+    "lat": 41.5518138,
+    "lon": -90.2245822
+  },
+  "tags": {
+    "check_date": "2026-09-12",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Tyson",
+    "note": "Plant Closed"
+  }
+},
+{
+  "type": "way",
   "id": 682570509,
   "center": {
     "lat": 34.2712926,
@@ -19578,6 +21695,25 @@
     "landuse": "industrial",
     "man_made": "works",
     "name": "Tyson Foods"
+  }
+},
+{
+  "type": "way",
+  "id": 682787070,
+  "center": {
+    "lat": 34.9050264,
+    "lon": -94.1014865
+  },
+  "tags": {
+    "addr:city": "Waldron",
+    "addr:housenumber": "442",
+    "addr:postcode": "72958",
+    "addr:state": "AR",
+    "addr:street": "Plant St.",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "livestock": "poultry",
+    "name": "Tyson Foods Waldron Complex"
   }
 },
 {
@@ -19794,20 +21930,6 @@
     "man_made": "works",
     "name": "Pilgrim's Pride",
     "operator": "Pilgrim's Pride"
-  }
-},
-{
-  "type": "way",
-  "id": 685013104,
-  "center": {
-    "lat": 51.9359412,
-    "lon": 6.0898733
-  },
-  "tags": {
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "product": "meat"
   }
 },
 {
@@ -20224,25 +22346,6 @@
 },
 {
   "type": "way",
-  "id": 699104214,
-  "center": {
-    "lat": 77.5585550,
-    "lon": 14.5172703
-  },
-  "tags": {
-    "building": "industrial",
-    "building:levels": "1",
-    "building:use": "office",
-    "description": "Old whaling station",
-    "industrial": "slaughterhouse",
-    "name": "Stacja Polarna Uniwersytetu Marii Curie-Skłodowskiej w Calypsobyen",
-    "office": "research",
-    "roof:shape": "gabled",
-    "start_date": "1918"
-  }
-},
-{
-  "type": "way",
   "id": 700003719,
   "center": {
     "lat": 41.8087934,
@@ -20573,6 +22676,20 @@
 },
 {
   "type": "way",
+  "id": 708017628,
+  "center": {
+    "lat": 47.8163294,
+    "lon": 6.3584360
+  },
+  "tags": {
+    "building": "industrial",
+    "industrial": "slaughterhouse",
+    "operator": "Société d'abattage des Vosges saônoises",
+    "source": "Cadastre. Mise à jour : 2019;survey 2019;Ortho HR 2022"
+  }
+},
+{
+  "type": "way",
   "id": 708017638,
   "center": {
     "lat": 47.8168520,
@@ -20743,8 +22860,8 @@
   "type": "way",
   "id": 715397265,
   "center": {
-    "lat": 6.0098818,
-    "lon": -73.6739467
+    "lat": 6.0098283,
+    "lon": -73.6738534
   },
   "tags": {
     "addr:city": "Vélez",
@@ -20841,6 +22958,20 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Chicken Farm"
+  }
+},
+{
+  "type": "way",
+  "id": 722554581,
+  "center": {
+    "lat": 19.6868907,
+    "lon": -155.0847936
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Kulana Foods"
   }
 },
 {
@@ -21124,12 +23255,13 @@
   "type": "way",
   "id": 732755345,
   "center": {
-    "lat": 35.3398653,
-    "lon": 44.3399415
+    "lat": 35.3399124,
+    "lon": 44.3399614
   },
   "tags": {
     "building": "yes",
     "industrial": "slaughterhouse",
+    "landuse": "industrial",
     "name:ar": "مجزرة كركوك",
     "name:ckb": "قەسابخانەی کەرکووک"
   }
@@ -21506,6 +23638,7 @@
   },
   "tags": {
     "addr:housenumber": "198",
+    "addr:place": "Урари",
     "building": "yes",
     "industrial": "slaughterhouse",
     "landuse": "industrial",
@@ -21520,7 +23653,11 @@
     "lon": 44.1067624
   },
   "tags": {
-    "addr:city": "هەولێر",
+    "addr:city": "ھەولێر",
+    "addr:district": "شارۆچکەی ناوەندیی ھەولێر",
+    "addr:province": "پارێزگای ھەولێر",
+    "addr:region": "کوردستان",
+    "addr:state": "کوردستان",
     "building": "yes",
     "industrial": "slaughterhouse",
     "name": "سەربڕخانەی بنەسراوە",
@@ -22273,7 +24410,6 @@
     "lon": 43.7052233
   },
   "tags": {
-    "building": "yes",
     "industrial": "slaughterhouse",
     "landuse": "industrial"
   }
@@ -22450,8 +24586,8 @@
   "type": "way",
   "id": 777881379,
   "center": {
-    "lat": -10.4510329,
-    "lon": -40.1477586
+    "lat": -10.4509653,
+    "lon": -40.1477458
   },
   "tags": {
     "building": "yes",
@@ -22780,6 +24916,19 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "کشتارگاه گوسفند و گاو"
+  }
+},
+{
+  "type": "way",
+  "id": 786006945,
+  "center": {
+    "lat": 4.8502900,
+    "lon": -74.9126998
+  },
+  "tags": {
+    "building": "house",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
   }
 },
 {
@@ -23270,8 +25419,8 @@
   "type": "way",
   "id": 801664297,
   "center": {
-    "lat": 17.8339756,
-    "lon": 83.3532339
+    "lat": 17.8336893,
+    "lon": 83.3531273
   },
   "tags": {
     "building": "yes",
@@ -23363,7 +25512,8 @@
     "height": "5.2",
     "industrial": "slaughterhouse",
     "landuse": "industrial",
-    "name": "Abattoir"
+    "name": "Abattoir",
+    "name:fr": "Abattoir"
   }
 },
 {
@@ -23472,6 +25622,20 @@
     "building": "yes",
     "industrial": "slaughterhouse",
     "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 809557367,
+  "center": {
+    "lat": 52.3174047,
+    "lon": 5.6085006
+  },
+  "tags": {
+    "animal": "duck",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Tomassen Duck-To"
   }
 },
 {
@@ -23638,7 +25802,7 @@
   "type": "way",
   "id": 815709482,
   "center": {
-    "lat": 40.5646077,
+    "lat": 40.5646011,
     "lon": -5.6685252
   },
   "tags": {
@@ -23820,6 +25984,20 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "کشتارگاه صنعتی بیرجند"
+  }
+},
+{
+  "type": "way",
+  "id": 819990724,
+  "center": {
+    "lat": 35.4529096,
+    "lon": -86.8658173
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "man_made": "works",
+    "name": "Old Hickory Smokehouse"
   }
 },
 {
@@ -24108,24 +26286,6 @@
     "name": "жывёламагільнік",
     "name:be": "жывёламагільнік",
     "name:ru": "скотомогильник"
-  }
-},
-{
-  "type": "way",
-  "id": 828613515,
-  "center": {
-    "lat": -17.4036427,
-    "lon": -66.3148742
-  },
-  "tags": {
-    "addr:city": "Vinto",
-    "addr:street": "Avenida Simón Iturri Patiño",
-    "barrier": "wall",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Matadero Central de Vinto",
-    "operator": "Gobierno Autónomo Municipal de Vinto",
-    "operator:type": "government"
   }
 },
 {
@@ -24693,8 +26853,8 @@
   "type": "way",
   "id": 862059435,
   "center": {
-    "lat": 17.9295292,
-    "lon": -88.9856937
+    "lat": 17.9297464,
+    "lon": -88.9856926
   },
   "tags": {
     "building": "yes",
@@ -25074,6 +27234,22 @@
 },
 {
   "type": "way",
+  "id": 875357132,
+  "center": {
+    "lat": 47.5961430,
+    "lon": -117.6952412
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Brooks Road Butcher",
+    "phone": "+1-509-993-4349",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
   "id": 877610459,
   "center": {
     "lat": 20.5643406,
@@ -25204,7 +27380,7 @@
   "id": 882923563,
   "center": {
     "lat": -23.3530411,
-    "lon": -51.3934145
+    "lon": -51.3933689
   },
   "tags": {
     "industrial": "slaughterhouse",
@@ -25550,62 +27726,6 @@
 },
 {
   "type": "way",
-  "id": 898473291,
-  "center": {
-    "lat": 31.8436122,
-    "lon": 13.9337628
-  },
-  "tags": {
-    "building": "yes",
-    "building:levels": "1",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial"
-  }
-},
-{
-  "type": "way",
-  "id": 898473292,
-  "center": {
-    "lat": 31.8429262,
-    "lon": 13.9334304
-  },
-  "tags": {
-    "building": "yes",
-    "building:levels": "1",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial"
-  }
-},
-{
-  "type": "way",
-  "id": 898476361,
-  "center": {
-    "lat": 31.8383053,
-    "lon": 13.9257850
-  },
-  "tags": {
-    "building": "yes",
-    "building:levels": "1",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial"
-  }
-},
-{
-  "type": "way",
-  "id": 898476362,
-  "center": {
-    "lat": 31.8381554,
-    "lon": 13.9252075
-  },
-  "tags": {
-    "building": "yes",
-    "building:levels": "1",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial"
-  }
-},
-{
-  "type": "way",
   "id": 898594015,
   "center": {
     "lat": 39.1528675,
@@ -25798,6 +27918,7 @@
     "lon": -3.6452373
   },
   "tags": {
+    "addr:city": "Maesteg",
     "addr:postcode": "CF34 0AJ",
     "building": "yes",
     "industrial": "slaughterhouse",
@@ -26068,6 +28189,23 @@
 },
 {
   "type": "way",
+  "id": 922923565,
+  "center": {
+    "lat": 51.5677253,
+    "lon": 31.1249318
+  },
+  "tags": {
+    "addr:housenumber": "2-А",
+    "addr:postcode": "15514",
+    "addr:street": "вулиця Перемоги",
+    "building": "industrial",
+    "description": "Для реконструкції та експлуатації забійного цеху",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
   "id": 922931198,
   "center": {
     "lat": -11.9388818,
@@ -26182,8 +28320,8 @@
   "type": "way",
   "id": 927172412,
   "center": {
-    "lat": 9.0363404,
-    "lon": -79.4453482
+    "lat": 9.0361825,
+    "lon": -79.4458791
   },
   "tags": {
     "addr:city": "Juan Díaz",
@@ -26209,6 +28347,36 @@
     "landuse": "industrial",
     "name": "National Beef Packing",
     "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 931199688,
+  "center": {
+    "lat": 54.0856969,
+    "lon": 19.3981398
+  },
+  "tags": {
+    "building": "industrial",
+    "building:levels": "1",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "source": "www.geoportal.gov.pl"
+  }
+},
+{
+  "type": "way",
+  "id": 931199914,
+  "center": {
+    "lat": 54.0852921,
+    "lon": 19.3970152
+  },
+  "tags": {
+    "building": "detached",
+    "building:levels": "1",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "source": "www.geoportal.gov.pl"
   }
 },
 {
@@ -26420,11 +28588,7 @@
   },
   "tags": {
     "building": "industrial",
-    "description": "slachthuis",
     "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Slachthuis Herveld",
-    "product": "meat",
     "ref:bag": "1734103000006119",
     "source": "BAG",
     "source:date": "2023-01-06",
@@ -26476,20 +28640,6 @@
     "building": "yes",
     "industrial": "slaughterhouse",
     "landuse": "industrial"
-  }
-},
-{
-  "type": "way",
-  "id": 940780144,
-  "center": {
-    "lat": 4.9230587,
-    "lon": -74.0310746
-  },
-  "tags": {
-    "building": "yes",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Tierra para ganaderia"
   }
 },
 {
@@ -26681,6 +28831,19 @@
 },
 {
   "type": "way",
+  "id": 951518553,
+  "center": {
+    "lat": -8.3097150,
+    "lon": 120.4932661
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "name": "Rumah Potong Hewan Reo"
+  }
+},
+{
+  "type": "way",
   "id": 952282128,
   "center": {
     "lat": -26.7389226,
@@ -26744,10 +28907,9 @@
     "addr:housename": "The Old Abattoir",
     "addr:postcode": "DH6 3NQ",
     "addr:street": "Stephens Terrace",
-    "addr:village": "Wheatley Hill",
-    "building": "yes",
+    "addr:suburb": "Wheatley Hill",
+    "building": "industrial",
     "industrial": "slaughterhouse",
-    "landuse": "industrial",
     "name": "Woolley Bros (North East) Ltd"
   }
 },
@@ -26911,7 +29073,7 @@
     "landuse": "industrial",
     "layer": "1",
     "name": "Procesadora de Aves Galipán",
-    "phone": "+58-212-2441579"
+    "phone": "+58 212 2441579"
   }
 },
 {
@@ -27650,18 +29812,6 @@
 },
 {
   "type": "way",
-  "id": 997184948,
-  "center": {
-    "lat": -6.4541399,
-    "lon": -76.4535299
-  },
-  "tags": {
-    "building": "industrial",
-    "industrial": "slaughterhouse"
-  }
-},
-{
-  "type": "way",
   "id": 997431368,
   "center": {
     "lat": -7.0132131,
@@ -27971,8 +30121,8 @@
   "type": "way",
   "id": 1009117150,
   "center": {
-    "lat": -30.5527581,
-    "lon": -65.9628406
+    "lat": -30.5527586,
+    "lon": -65.9628344
   },
   "tags": {
     "building": "yes",
@@ -28249,12 +30399,13 @@
     "lon": 44.2262082
   },
   "tags": {
-    "building": "yes",
     "description": "بيع الاغنام والابقار واللحوم",
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "layer": "1",
-    "name": "مسلخ نقم"
+    "name": "مسلخ نقم",
+    "name:ar": "مسلخ نقم",
+    "name:en": "Naqam Slaughterhouse"
   }
 },
 {
@@ -28323,6 +30474,25 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Karol Zakłady Mięsne"
+  }
+},
+{
+  "type": "way",
+  "id": 1028953630,
+  "center": {
+    "lat": 33.9731882,
+    "lon": -83.3886875
+  },
+  "tags": {
+    "addr:city": "Athens",
+    "addr:housenumber": "825",
+    "addr:postcode": "30601",
+    "addr:street": "Barber Street",
+    "building": "industrial",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Pilgrim's Fresh Plant",
+    "ref:athensclarkeaddress": "41478"
   }
 },
 {
@@ -28711,6 +30881,7 @@
     "building:levels": "3",
     "industrial": "slaughterhouse",
     "industrial:start_date": "2010",
+    "landuse": "industrial",
     "name": "Old Line Custom Meat Company",
     "operator": "Old Line Custom Meat Company, LLC",
     "owner": "George G. Ruppersburger & Sons",
@@ -28757,7 +30928,21 @@
     "building": "industrial",
     "contact:website": "https://www.himmerlandskoed.dk/",
     "industrial": "slaughterhouse",
-    "name": "Himmerlandskød"
+    "name": "Himmerlandskød",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1054137810,
+  "center": {
+    "lat": -5.3274698,
+    "lon": 120.1329943
+  },
+  "tags": {
+    "building": "house",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
   }
 },
 {
@@ -29173,7 +31358,7 @@
   "type": "way",
   "id": 1073435084,
   "center": {
-    "lat": 52.2133578,
+    "lat": 52.2133561,
     "lon": 20.1903784
   },
   "tags": {
@@ -29505,8 +31690,8 @@
   "type": "way",
   "id": 1084956064,
   "center": {
-    "lat": -11.6761946,
-    "lon": -39.0216932
+    "lat": -11.6761697,
+    "lon": -39.0216905
   },
   "tags": {
     "building": "yes",
@@ -29518,21 +31703,8 @@
   "type": "way",
   "id": 1084956065,
   "center": {
-    "lat": -11.6760363,
-    "lon": -39.0211970
-  },
-  "tags": {
-    "building": "yes",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial"
-  }
-},
-{
-  "type": "way",
-  "id": 1084956066,
-  "center": {
-    "lat": -11.6762280,
-    "lon": -39.0210605
+    "lat": -11.6760200,
+    "lon": -39.0211803
   },
   "tags": {
     "building": "yes",
@@ -29544,8 +31716,8 @@
   "type": "way",
   "id": 1084956067,
   "center": {
-    "lat": -11.6763922,
-    "lon": -39.0211971
+    "lat": -11.6763515,
+    "lon": -39.0211678
   },
   "tags": {
     "building": "yes",
@@ -29557,8 +31729,8 @@
   "type": "way",
   "id": 1084956068,
   "center": {
-    "lat": -11.6755899,
-    "lon": -39.0213638
+    "lat": -11.6755561,
+    "lon": -39.0213664
   },
   "tags": {
     "building": "yes",
@@ -29570,8 +31742,8 @@
   "type": "way",
   "id": 1084956069,
   "center": {
-    "lat": -11.6755935,
-    "lon": -39.0217174
+    "lat": -11.6755519,
+    "lon": -39.0217376
   },
   "tags": {
     "building": "yes",
@@ -29584,13 +31756,14 @@
   "id": 1085106306,
   "center": {
     "lat": -24.5620058,
-    "lon": 17.9619627
+    "lon": 17.9619466
   },
   "tags": {
-    "building": "yes",
+    "addr:city": "Mariental",
     "industrial": "slaughterhouse",
     "landuse": "industrial",
-    "name": "Mariental Abattoir"
+    "name": "Farmers Meat",
+    "website": "https://www.farmersmeat.com.na/"
   }
 },
 {
@@ -29883,8 +32056,8 @@
   "type": "way",
   "id": 1092746924,
   "center": {
-    "lat": -7.2691043,
-    "lon": -37.3481306
+    "lat": -7.2690925,
+    "lon": -37.3481314
   },
   "tags": {
     "building": "yes",
@@ -29923,6 +32096,19 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Abatedouro Público de Lajedo"
+  }
+},
+{
+  "type": "way",
+  "id": 1094655088,
+  "center": {
+    "lat": -36.4477203,
+    "lon": 145.2244108
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
   }
 },
 {
@@ -30286,7 +32472,8 @@
   },
   "tags": {
     "industrial": "slaughterhouse",
-    "landuse": "industrial"
+    "landuse": "industrial",
+    "name": "Morgan Beef"
   }
 },
 {
@@ -30480,7 +32667,7 @@
   "type": "way",
   "id": 1117690341,
   "center": {
-    "lat": 1.5435988,
+    "lat": 1.5435665,
     "lon": 30.2146233
   },
   "tags": {
@@ -30568,8 +32755,8 @@
   "type": "way",
   "id": 1121871984,
   "center": {
-    "lat": -11.4170991,
-    "lon": -58.7632618
+    "lat": -11.4171089,
+    "lon": -58.7632533
   },
   "tags": {
     "building": "yes",
@@ -30783,8 +32970,8 @@
   "type": "way",
   "id": 1135636839,
   "center": {
-    "lat": 6.6607883,
-    "lon": -1.6036155
+    "lat": 6.6607735,
+    "lon": -1.6035378
   },
   "tags": {
     "fixme": "extend",
@@ -30895,7 +33082,8 @@
   "tags": {
     "area": "yes",
     "industrial": "slaughterhouse",
-    "landuse": "industrial"
+    "landuse": "industrial",
+    "name": "Fletcher International WA"
   }
 },
 {
@@ -31176,12 +33364,24 @@
     "lon": 5.9753711
   },
   "tags": {
+    "addr:city": "Apeldoorn",
+    "addr:housenumber": "77",
+    "addr:postcode": "7333NP",
+    "addr:street": "Laan van Malkenschoten",
+    "animal": "pig",
     "barrier": "fence",
+    "branch": "Apeldoorn",
+    "description": "slachthuis voor varkens",
     "industrial": "slaughterhouse",
     "landuse": "industrial",
-    "name": "Vion Food Group",
+    "name": "Vion",
+    "nvwa_toezicht": "permanent",
+    "official_name": "Vion Apeldoorn B.V.",
+    "operator": "Vion Food Group",
+    "operator:website": "https://www.vionfoodgroup.com",
+    "operator:wikidata": "Q495334",
     "phone": "+31 88 995 4200",
-    "website": "https://www.vionfoodgroup.com/nl/locaties/vion-apeldoorn-b-v/"
+    "website": "https://www.vionfoodgroup.com/nl/locaties/vion-apeldoorn-b-v"
   }
 },
 {
@@ -31911,8 +34111,8 @@
   "type": "way",
   "id": 1191566631,
   "center": {
-    "lat": 56.5126634,
-    "lon": 27.3239686
+    "lat": 56.5126699,
+    "lon": 27.3240487
   },
   "tags": {
     "industrial": "slaughterhouse",
@@ -32121,8 +34321,8 @@
   "type": "way",
   "id": 1198784130,
   "center": {
-    "lat": -34.2688291,
-    "lon": -62.7097777
+    "lat": -34.2688249,
+    "lon": -62.7097778
   },
   "tags": {
     "addr:city": "Rufino",
@@ -32131,10 +34331,10 @@
     "addr:province": "Santa Fe",
     "addr:street": "Moreno",
     "description": "Frigorifico de Liebres",
+    "disused:landuse": "industrial",
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Rigon SRL",
-    "phone": "+54 3382 427207",
     "product": "Hare meat"
   }
 },
@@ -32335,19 +34535,6 @@
 },
 {
   "type": "way",
-  "id": 1209909625,
-  "center": {
-    "lat": -28.5214521,
-    "lon": -49.3229722
-  },
-  "tags": {
-    "building": "yes",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial"
-  }
-},
-{
-  "type": "way",
   "id": 1210344734,
   "center": {
     "lat": 29.8565076,
@@ -32507,6 +34694,21 @@
     "building": "yes",
     "industrial": "slaughterhouse",
     "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1219331617,
+  "center": {
+    "lat": 49.7519695,
+    "lon": 21.4762493
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "man_made": "works",
+    "name": "Zakład Masarski Bieszczady",
+    "product": "meat"
   }
 },
 {
@@ -32760,6 +34962,31 @@
 },
 {
   "type": "way",
+  "id": 1227896581,
+  "center": {
+    "lat": 45.8849082,
+    "lon": 19.4580045
+  },
+  "tags": {
+    "addr:housenumber": "75",
+    "addr:street": "Пачирски пут",
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/mohacimesara",
+    "email": "info@mohaci.com",
+    "industrial": "slaughterhouse",
+    "int_name": "Mohaci",
+    "landuse": "industrial",
+    "name": "Mohači",
+    "name:sr": "Мохачи",
+    "name:sr-Latn": "Mohači",
+    "opening_hours": "Mo-Fr 06:00-14:00",
+    "phone": "+381 24 741237",
+    "ref:RS:kucni_broj": "4345211",
+    "website": "https://mohaci.com/"
+  }
+},
+{
+  "type": "way",
   "id": 1227943365,
   "center": {
     "lat": 42.3604182,
@@ -32884,6 +35111,20 @@
     "landuse": "industrial",
     "name": "Fieldstone Meats Of Alabama, Inc.",
     "phone": "+1 205-625-3686"
+  }
+},
+{
+  "type": "way",
+  "id": 1234705913,
+  "center": {
+    "lat": 38.3033083,
+    "lon": -5.6019151
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "GAEX (Grupo Alimentario Extremeño)"
   }
 },
 {
@@ -33405,13 +35646,12 @@
 },
 {
   "type": "way",
-  "id": 1269320658,
+  "id": 1269861959,
   "center": {
-    "lat": 43.5481351,
-    "lon": -7.0559009
+    "lat": 43.5480716,
+    "lon": -7.0559622
   },
   "tags": {
-    "building": "yes",
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Matadoiro de Ribadeo"
@@ -33706,7 +35946,6 @@
     "lon": 53.6050331
   },
   "tags": {
-    "building": "yes",
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "کشتارگاه مرغ"
@@ -33720,7 +35959,6 @@
     "lon": 53.6330470
   },
   "tags": {
-    "building": "yes",
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "مرغداری هدهد"
@@ -34143,6 +36381,27 @@
 },
 {
   "type": "way",
+  "id": 1312816245,
+  "center": {
+    "lat": 52.2163603,
+    "lon": -3.9224490
+  },
+  "tags": {
+    "addr:city": "Tregaron",
+    "addr:housename": "Rhyd y Gwreiddyn",
+    "addr:postcode": "SY25 6NH",
+    "contact:facebook": "https://www.facebook.com/p/CIG-OEN-CARON-100091513313721/",
+    "email": "cigoen@outlook.com",
+    "fhrs:id": "978161",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Cig Oen Caron",
+    "operator": "Cig Oen Caron Cyf",
+    "phone": "+44 1974 298964"
+  }
+},
+{
+  "type": "way",
   "id": 1312928589,
   "center": {
     "lat": 12.1688951,
@@ -34191,9 +36450,8 @@
   "tags": {
     "addr:housenumber": "83",
     "addr:street": "Kotkojantie",
-    "building": "yes",
+    "building": "industrial",
     "industrial": "slaughterhouse",
-    "landuse": "industrial",
     "name": "Paimion Teurastamo"
   }
 },
@@ -34295,8 +36553,8 @@
   "type": "way",
   "id": 1317636418,
   "center": {
-    "lat": 38.5071871,
-    "lon": -8.8472305
+    "lat": 38.5070041,
+    "lon": -8.8470404
   },
   "tags": {
     "industrial": "slaughterhouse",
@@ -34323,7 +36581,7 @@
   "id": 1318483757,
   "center": {
     "lat": 57.7857982,
-    "lon": 26.0541108
+    "lon": 26.0541092
   },
   "tags": {
     "addr:city": "Valga",
@@ -34465,15 +36723,17 @@
   "type": "way",
   "id": 1325283508,
   "center": {
-    "lat": 51.2793664,
-    "lon": -0.7447865
+    "lat": 51.2793561,
+    "lon": -0.7447949
   },
   "tags": {
+    "addr:postcode": "GU14 6JT",
     "building": "yes",
     "industrial": "slaughterhouse",
-    "landuse": "industrial",
     "name": "Newman's Abattoir",
-    "source": "microsoft/BuildingFootprints"
+    "ref:GB:uprn": "200002884207",
+    "source": "microsoft/BuildingFootprints",
+    "source:addr:postcode": "ONSUD;OS Open UPRN"
   }
 },
 {
@@ -34549,8 +36809,8 @@
   "type": "way",
   "id": 1329594581,
   "center": {
-    "lat": 47.7817196,
-    "lon": 9.1989320
+    "lat": 47.7817137,
+    "lon": 9.1989551
   },
   "tags": {
     "industrial": "slaughterhouse",
@@ -35403,28 +37663,8 @@
     "landuse": "industrial",
     "name": "Corella Frigorífico",
     "opening_hours": "Mo-Fr 08:00-18:00",
-    "phone": "2730900202",
+    "phone": "+55 27 3090 0202",
     "website": "https://corella.com.br/"
-  }
-},
-{
-  "type": "way",
-  "id": 1361430810,
-  "center": {
-    "lat": 52.2655953,
-    "lon": 5.1212554
-  },
-  "tags": {
-    "building": "industrial",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Slachterij 's-Graveland",
-    "product": "meat",
-    "ref:bag": "1696100000004243",
-    "source": "BAG",
-    "source:date": "2014-05-07",
-    "start_date": "1960"
   }
 },
 {
@@ -35899,6 +38139,18 @@
 },
 {
   "type": "way",
+  "id": 1382573339,
+  "center": {
+    "lat": 54.6423141,
+    "lon": -6.7301984
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
   "id": 1382660793,
   "center": {
     "lat": 35.3180621,
@@ -35997,13 +38249,20 @@
   "type": "way",
   "id": 1387024403,
   "center": {
-    "lat": 8.5748727,
-    "lon": 123.3842063
+    "lat": 8.5750664,
+    "lon": 123.3841157
   },
   "tags": {
-    "building": "yes",
+    "addr:barangay": "Lugdungan",
+    "addr:city": "Dipolog City",
+    "addr:neighbourhood": "Balintawak",
+    "addr:postcode": "7100",
+    "addr:province": "Zamboanga del Norte",
+    "addr:street": "Pangadlaw Road",
     "industrial": "slaughterhouse",
-    "landuse": "industrial"
+    "landuse": "industrial",
+    "name": "Dipolog City AA Slaughterhouse",
+    "operator": "City Government of Dipolog"
   }
 },
 {
@@ -36087,7 +38346,7 @@
   "type": "way",
   "id": 1389305476,
   "center": {
-    "lat": 51.8929261,
+    "lat": 51.8929157,
     "lon": 20.0327283
   },
   "tags": {
@@ -36139,7 +38398,7 @@
   "id": 1392340248,
   "center": {
     "lat": 39.8392115,
-    "lon": -0.4696088
+    "lon": -0.4696104
   },
   "tags": {
     "industrial": "slaughterhouse",
@@ -36402,6 +38661,18 @@
 },
 {
   "type": "way",
+  "id": 1420332008,
+  "center": {
+    "lat": 13.9439172,
+    "lon": 106.0187013
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
   "id": 1420724264,
   "center": {
     "lat": 39.1186158,
@@ -36409,9 +38680,10 @@
   },
   "tags": {
     "addr:city": "Wellston",
+    "addr:housenumber": "400",
     "addr:postcode": "45692",
     "addr:state": "OH",
-    "addr:street": "West Broadway Street",
+    "addr:street": "Scott Lane",
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Dave's Custom Butchering"
@@ -36480,7 +38752,6 @@
   "tags": {
     "addr:city": "Saint-Alexandre-de-Kamouraska",
     "addr:housenumber": "767",
-    "addr:province": "QC",
     "addr:street": "Route 289",
     "building": "industrial",
     "industrial": "slaughterhouse",
@@ -36554,6 +38825,21 @@
     "phone": "+1-830-484-2888",
     "website": "https://www.wiatreksmeatmarket.com",
     "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1426003613,
+  "center": {
+    "lat": 42.1457557,
+    "lon": 14.6053255
+  },
+  "tags": {
+    "contact:phone": "+39 0873 900355",
+    "farmyard": "animal",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Macceleria Marcucci"
   }
 },
 {
@@ -36655,10 +38941,33 @@
 },
 {
   "type": "way",
+  "id": 1431641581,
+  "center": {
+    "lat": 51.9486058,
+    "lon": 6.2248767
+  },
+  "tags": {
+    "addr:city": "Wehl",
+    "addr:housenumber": "2",
+    "addr:postcode": "7031HZ",
+    "addr:street": "Argonstraat",
+    "animal": "chicken",
+    "description": "Slachthuis voor kippen",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Slachthuis Esbro",
+    "nvwa_toezicht": "permanent",
+    "operator": "B.V. Esbro",
+    "phone": "+31 314 332 741",
+    "website": "https://www.esbro.nl"
+  }
+},
+{
+  "type": "way",
   "id": 1432654161,
   "center": {
-    "lat": -13.8516545,
-    "lon": -172.0229523
+    "lat": -13.8516590,
+    "lon": -172.0225320
   },
   "tags": {
     "building": "yes",
@@ -36962,8 +39271,8 @@
   "type": "way",
   "id": 1450669204,
   "center": {
-    "lat": 53.1604613,
-    "lon": 15.4018801
+    "lat": 53.1603334,
+    "lon": 15.4017698
   },
   "tags": {
     "industrial": "slaughterhouse",
@@ -36981,29 +39290,6 @@
     "building": "yes",
     "industrial": "slaughterhouse",
     "landuse": "industrial"
-  }
-},
-{
-  "type": "way",
-  "id": 1455758673,
-  "center": {
-    "lat": 51.5665754,
-    "lon": 5.1025596
-  },
-  "tags": {
-    "building": "yes",
-    "description": "slachthuis runderen",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "livestock": "runderen",
-    "name": "Slachthuis VION",
-    "operator": "VION Food Group",
-    "product": "meat",
-    "ref:bag": "0855100000825562",
-    "source": "BAG",
-    "source:date": "2025-12-03",
-    "start_date": "2025",
-    "website": "https://www.vionfoodgroup.com/nl"
   }
 },
 {
@@ -37418,30 +39704,6 @@
 },
 {
   "type": "way",
-  "id": 1465664901,
-  "center": {
-    "lat": 52.3469730,
-    "lon": 5.9919041
-  },
-  "tags": {
-    "building": "industrial",
-    "description": "slachthuis",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "livestock": "cattle",
-    "man_made": "works",
-    "name": "Slachthuis Gosschalk",
-    "operator": "Exportslachterij Family Beef B.V.",
-    "product": "meat",
-    "ref:bag": "0232100000010895",
-    "source": "BAG",
-    "source:date": "2014-05-07",
-    "start_date": "1950",
-    "website": "https://familybeef.nl/"
-  }
-},
-{
-  "type": "way",
   "id": 1466436279,
   "center": {
     "lat": 45.8992259,
@@ -37471,7 +39733,7 @@
   "id": 1468569648,
   "center": {
     "lat": -18.8804542,
-    "lon": -41.9466232
+    "lon": -41.9470989
   },
   "tags": {
     "industrial": "slaughterhouse",
@@ -37508,11 +39770,10 @@
   "type": "way",
   "id": 1469907570,
   "center": {
-    "lat": 6.2994895,
+    "lat": 6.2994950,
     "lon": -75.5621737
   },
   "tags": {
-    "building": "yes",
     "industrial": "slaughterhouse",
     "landuse": "industrial"
   }
@@ -37521,11 +39782,10 @@
   "type": "way",
   "id": 1469907571,
   "center": {
-    "lat": 6.2998993,
+    "lat": 6.2999043,
     "lon": -75.5627233
   },
   "tags": {
-    "building": "yes",
     "industrial": "slaughterhouse",
     "landuse": "industrial"
   }
@@ -37538,7 +39798,6 @@
     "lon": -75.5616462
   },
   "tags": {
-    "building": "yes",
     "industrial": "slaughterhouse",
     "landuse": "industrial"
   }
@@ -37548,10 +39807,9 @@
   "id": 1469907573,
   "center": {
     "lat": 6.3016268,
-    "lon": -75.5621711
+    "lon": -75.5621757
   },
   "tags": {
-    "building": "yes",
     "industrial": "slaughterhouse",
     "landuse": "industrial"
   }
@@ -37950,6 +40208,20 @@
 },
 {
   "type": "way",
+  "id": 1491378392,
+  "center": {
+    "lat": 40.3532553,
+    "lon": -92.5644931
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Westerns Smokehouse"
+  }
+},
+{
+  "type": "way",
   "id": 1492083935,
   "center": {
     "lat": -19.6904711,
@@ -38021,7 +40293,7 @@
   "type": "way",
   "id": 1495291710,
   "center": {
-    "lat": -7.2690080,
+    "lat": -7.2690079,
     "lon": -37.3480701
   },
   "tags": {
@@ -38151,23 +40423,6 @@
 },
 {
   "type": "way",
-  "id": 1499806138,
-  "center": {
-    "lat": 52.1314473,
-    "lon": 5.0715641
-  },
-  "tags": {
-    "description": "Halal slachthuis voor kippen, eenden, kalkoenen en konijnen.",
-    "diet:halal": "yes",
-    "industrial": "slaughterhouse",
-    "landuse": "industrial",
-    "name": "Slachthuis de Frissche Roemer",
-    "product": "meat",
-    "website": "https://www.halalgeslacht.nl/"
-  }
-},
-{
-  "type": "way",
   "id": 1500237868,
   "center": {
     "lat": 15.7554703,
@@ -38232,6 +40487,20 @@
     "landuse": "industrial",
     "name": "Matadero Frigorífico de Begíjar",
     "operator": "Mafribesa"
+  }
+},
+{
+  "type": "way",
+  "id": 1503526228,
+  "center": {
+    "lat": 42.6921508,
+    "lon": -6.5082397
+  },
+  "tags": {
+    "building": "industrial",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Matadero Municipal de Toreno"
   }
 },
 {
@@ -38314,13 +40583,14 @@
   "type": "way",
   "id": 1518527101,
   "center": {
-    "lat": 8.1184465,
+    "lat": 8.1184438,
     "lon": -63.5087664
   },
   "tags": {
     "industrial": "slaughterhouse",
     "landuse": "industrial",
-    "name": "Matadero Municipal"
+    "name": "Matadero Municipal",
+    "old_name": "Matadero Modelo de Cañafístola"
   }
 },
 {
@@ -38361,6 +40631,1257 @@
     "industrial": "slaughterhouse",
     "landuse": "industrial",
     "name": "Lusiaves - Quinta de São Tomé"
+  }
+},
+{
+  "type": "way",
+  "id": 1525186843,
+  "center": {
+    "lat": 41.6066741,
+    "lon": 14.2685882
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1526422285,
+  "center": {
+    "lat": 42.1874830,
+    "lon": -7.9439544
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Matadoiro Municipal de Celanova",
+    "name:gl": "Matadoiro Municipal de Celanova"
+  }
+},
+{
+  "type": "way",
+  "id": 1526880580,
+  "center": {
+    "lat": 24.9479130,
+    "lon": 55.5114219
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Al Lisaili Abattoir",
+    "name:ar": "مقصب الليسيلي",
+    "name:en": "Al Lisaili Abattoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1527286813,
+  "center": {
+    "lat": 19.5807327,
+    "lon": 75.6312058
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1527305583,
+  "center": {
+    "lat": 40.9510777,
+    "lon": 29.3464757
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1527662048,
+  "center": {
+    "lat": 51.3379855,
+    "lon": 6.0146438
+  },
+  "tags": {
+    "addr:city": "Helden",
+    "addr:housenumber": "11",
+    "addr:postcode": "5988NX",
+    "addr:street": "Dekeshorst",
+    "animal": "turkey",
+    "description": "slachthuis voor kalkoenen",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "De Sjroete Farm",
+    "website": "https://www.desjroetefarm.nl"
+  }
+},
+{
+  "type": "way",
+  "id": 1527697512,
+  "center": {
+    "lat": -26.8866230,
+    "lon": -65.2495977
+  },
+  "tags": {
+    "access": "private",
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "slaughterhouse",
+    "name": "Matadero privado"
+  }
+},
+{
+  "type": "way",
+  "id": 1528213464,
+  "center": {
+    "lat": -27.4531013,
+    "lon": 31.6188826
+  },
+  "tags": {
+    "building": "farm_auxiliary",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Meijershoek Crocodile Abattoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1528838420,
+  "center": {
+    "lat": -17.4294313,
+    "lon": -66.1816101
+  },
+  "tags": {
+    "addr:city": "Cochabamba",
+    "addr:neighbourhood": "Villa Eduardo López - Champarancho",
+    "addr:street": "Avenida Champa Rancho",
+    "barrier": "wall",
+    "disused:landuse": "industrial",
+    "end_date": "~1999",
+    "industrial": "slaughterhouse",
+    "name": "Matadero San Jorge"
+  }
+},
+{
+  "type": "way",
+  "id": 1530169776,
+  "center": {
+    "lat": 42.4589067,
+    "lon": 76.2099016
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "ОсОО «Балыкчы эт комбинаты»",
+    "operator": "ОсОО «Балыкчы эт комбинаты»"
+  }
+},
+{
+  "type": "way",
+  "id": 1530380752,
+  "center": {
+    "lat": 46.1842805,
+    "lon": 26.7381408
+  },
+  "tags": {
+    "addr:city": "Cașin",
+    "addr:postcode": "607090",
+    "addr:street": "Strada Abatorului",
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Abator ROGER SRL"
+  }
+},
+{
+  "type": "way",
+  "id": 1530704530,
+  "center": {
+    "lat": 49.7420218,
+    "lon": 8.7655366
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1530708975,
+  "center": {
+    "lat": 49.7419860,
+    "lon": 8.7655550
+  },
+  "tags": {
+    "building": "industrial",
+    "industrial": "slaughterhouse"
+  }
+},
+{
+  "type": "way",
+  "id": 1531419666,
+  "center": {
+    "lat": 42.4492697,
+    "lon": -8.0329871
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Matadoiro do Carballiño",
+    "name:gl": "Matadoiro do Carballiño"
+  }
+},
+{
+  "type": "way",
+  "id": 1532145300,
+  "center": {
+    "lat": 49.2501119,
+    "lon": 24.4881861
+  },
+  "tags": {
+    "contact:website": "https://www.tornadomiaso.com.ua",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Торнадо М'ясо",
+    "name:en": "Tornado Miaso"
+  }
+},
+{
+  "type": "way",
+  "id": 1532340494,
+  "center": {
+    "lat": 28.8300149,
+    "lon": 115.3777855
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "靖安县生猪定点屠宰厂"
+  }
+},
+{
+  "type": "way",
+  "id": 1534382078,
+  "center": {
+    "lat": 5.1960285,
+    "lon": -73.8839894
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "grass",
+    "name": "Feria Ganadera"
+  }
+},
+{
+  "type": "way",
+  "id": 1534586265,
+  "center": {
+    "lat": 70.8844350,
+    "lon": 78.4677458
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Пункт забоя оленей"
+  }
+},
+{
+  "type": "way",
+  "id": 1534882284,
+  "center": {
+    "lat": 49.7037472,
+    "lon": 15.0281479
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Rabbit Trhový Štěpánov"
+  }
+},
+{
+  "type": "way",
+  "id": 1536561495,
+  "center": {
+    "lat": -30.6915454,
+    "lon": 26.6985544
+  },
+  "tags": {
+    "addr:city": "Maletswai",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1536946548,
+  "center": {
+    "lat": -25.7056304,
+    "lon": 30.0546140
+  },
+  "tags": {
+    "addr:city": "eMakhazeni",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "eMakhazeni Abattoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1539671964,
+  "center": {
+    "lat": -29.5212593,
+    "lon": -52.1875954
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1540990294,
+  "center": {
+    "lat": 0.2412537,
+    "lon": 32.9262960
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1541267773,
+  "center": {
+    "lat": -6.7057526,
+    "lon": -36.6627194
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "name": "Matadouro Público de Parelhas"
+  }
+},
+{
+  "type": "way",
+  "id": 1541367258,
+  "center": {
+    "lat": -17.5897647,
+    "lon": -65.8456166
+  },
+  "tags": {
+    "addr:city": "Punata",
+    "barrier": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Matadero Municipal Punata",
+    "operator": "Gobierno Autónomo Municipal de Punata",
+    "operator:short": "GAMP",
+    "operator:type": "government",
+    "start_date": "2023"
+  }
+},
+{
+  "type": "way",
+  "id": 1541421928,
+  "center": {
+    "lat": 13.2889067,
+    "lon": -16.6580723
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Abattoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1543303576,
+  "center": {
+    "lat": 42.0219675,
+    "lon": 14.4902413
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Tornese",
+    "operator": "Torbay Councilnese Srl"
+  }
+},
+{
+  "type": "way",
+  "id": 1543934206,
+  "center": {
+    "lat": 4.0904051,
+    "lon": -74.4758288
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Recinto ganadero"
+  }
+},
+{
+  "type": "way",
+  "id": 1545377252,
+  "center": {
+    "lat": 48.9636540,
+    "lon": 9.4326438
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1545681038,
+  "center": {
+    "lat": 24.3654234,
+    "lon": 111.6717579
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "贺州市正旭食品有限公司(中心屠宰场)"
+  }
+},
+{
+  "type": "way",
+  "id": 1547360709,
+  "center": {
+    "lat": 20.9926198,
+    "lon": -101.2933739
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Rastro Municipal",
+    "operator": "Municipality"
+  }
+},
+{
+  "type": "way",
+  "id": 1547533265,
+  "center": {
+    "lat": 40.8123475,
+    "lon": 35.6428420
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Yurt Et Kurban Kesim Yeri"
+  }
+},
+{
+  "type": "way",
+  "id": 1548266207,
+  "center": {
+    "lat": 23.0660811,
+    "lon": 120.2253047
+  },
+  "tags": {
+    "addr:city": "臺南市",
+    "addr:country": "TW",
+    "addr:district": "安南區",
+    "addr:full": "臺南市安南區州南里13鄰長和路二段12巷28號",
+    "addr:hamlet": "州南里",
+    "addr:housenumber": "28號",
+    "addr:neighbourhood": "13",
+    "addr:postcode": "709",
+    "addr:street": "長和路二段12巷",
+    "fax": "+886 6 356 1457",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "安南肉品市場",
+    "operator": "臺南市肉品市場股份有限公司",
+    "phone": "+886 6 356 4111"
+  }
+},
+{
+  "type": "way",
+  "id": 1549465631,
+  "center": {
+    "lat": 19.0431216,
+    "lon": -101.1560250
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Rastro Municipal"
+  }
+},
+{
+  "type": "way",
+  "id": 1550374701,
+  "center": {
+    "lat": -6.2286205,
+    "lon": 106.3298048
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Gizindo Sejahtera Raya"
+  }
+},
+{
+  "type": "way",
+  "id": 1550839719,
+  "center": {
+    "lat": -14.7774056,
+    "lon": -71.4174441
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Camal Municipal Yauri"
+  }
+},
+{
+  "type": "way",
+  "id": 1551326753,
+  "center": {
+    "lat": 54.0855373,
+    "lon": 19.3967994
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1551326754,
+  "center": {
+    "lat": 54.0854192,
+    "lon": 19.3969112
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1552916463,
+  "center": {
+    "lat": 42.5763261,
+    "lon": -8.9938450
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Matadero Comarcal del Barbanza",
+    "name:gl": "Matadoiro Comarcal do Barbanza",
+    "operator": "Josoni S.L.",
+    "website": "https://www.josoni.com/index.php/es/"
+  }
+},
+{
+  "type": "way",
+  "id": 1553555536,
+  "center": {
+    "lat": 33.0710019,
+    "lon": 50.9995142
+  },
+  "tags": {
+    "addr:city": "دهق",
+    "check_date": "2026-08-30",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "loc_name": "حَج دهقان",
+    "loc_name:en": "Haj Dehghan",
+    "name": "مرغداری حاج دهقان دهق",
+    "name:en": "Haj Dehghan Poultry Farm Dehagh"
+  }
+},
+{
+  "type": "way",
+  "id": 1553556592,
+  "center": {
+    "lat": 33.0779226,
+    "lon": 50.9900274
+  },
+  "tags": {
+    "addr:city": "دهق",
+    "check_date": "2026-08-30",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "گاوداری ابراهیم کلانتری دهق",
+    "name:en": "Ebrahim Kalantari Dehagh cattle farm"
+  }
+},
+{
+  "type": "way",
+  "id": 1553587764,
+  "center": {
+    "lat": 40.3903854,
+    "lon": -8.4510031
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1554496924,
+  "center": {
+    "lat": 43.9198343,
+    "lon": 4.1945213
+  },
+  "tags": {
+    "area": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "DUC"
+  }
+},
+{
+  "type": "way",
+  "id": 1554858053,
+  "center": {
+    "lat": -22.2783838,
+    "lon": -42.5336033
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Acougue Dos Faria"
+  }
+},
+{
+  "type": "way",
+  "id": 1556371807,
+  "center": {
+    "lat": 19.9418776,
+    "lon": 56.2607864
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "مسلخ بلدية هيماء"
+  }
+},
+{
+  "type": "way",
+  "id": 1557328933,
+  "center": {
+    "lat": -6.3544259,
+    "lon": -39.3117395
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Antigo Abatedouro Municipal",
+    "opening_hours": "Desativado"
+  }
+},
+{
+  "type": "way",
+  "id": 1557490225,
+  "center": {
+    "lat": 45.5513948,
+    "lon": 3.7313829
+  },
+  "tags": {
+    "addr:housenumber": "32 bis",
+    "addr:street": "Avenue de la Dore",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Abattoir Municipal",
+    "operator:type": "public",
+    "owner": "Ville d'Ambert",
+    "product": "meat"
+  }
+},
+{
+  "type": "way",
+  "id": 1557980864,
+  "center": {
+    "lat": -2.0437366,
+    "lon": -80.7197576
+  },
+  "tags": {
+    "building": "industrial",
+    "industrial": "slaughterhouse",
+    "name": "Granja Corazon",
+    "operator": "Sr. Mauro Tomala"
+  }
+},
+{
+  "type": "way",
+  "id": 1558139487,
+  "center": {
+    "lat": 51.1603556,
+    "lon": 0.2787680
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1560747768,
+  "center": {
+    "lat": 55.7345881,
+    "lon": 49.1822103
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Площадка для курбана"
+  }
+},
+{
+  "type": "way",
+  "id": 1561354921,
+  "center": {
+    "lat": 42.9866167,
+    "lon": -3.0124231
+  },
+  "tags": {
+    "building": "industrial",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Centro transformación cárnica Belardi"
+  }
+},
+{
+  "type": "way",
+  "id": 1562973025,
+  "center": {
+    "lat": 50.9791577,
+    "lon": -0.2806703
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1563561725,
+  "center": {
+    "lat": 42.3400827,
+    "lon": 25.0778050
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1564242106,
+  "center": {
+    "lat": 53.9615301,
+    "lon": -1.0097797
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1564244793,
+  "center": {
+    "lat": 53.9615103,
+    "lon": -1.0097765
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "ABP (York)"
+  }
+},
+{
+  "type": "way",
+  "id": 1564976261,
+  "center": {
+    "lat": 56.1332373,
+    "lon": 8.9815774
+  },
+  "tags": {
+    "animal": "pig",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1565174184,
+  "center": {
+    "lat": -24.7895614,
+    "lon": 30.3071050
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1566748648,
+  "center": {
+    "lat": 12.8506119,
+    "lon": 74.8682759
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "quality chicken"
+  }
+},
+{
+  "type": "way",
+  "id": 1567481191,
+  "center": {
+    "lat": -32.6509931,
+    "lon": 151.2339566
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "EC Throsby"
+  }
+},
+{
+  "type": "way",
+  "id": 1567959021,
+  "center": {
+    "lat": 42.7087229,
+    "lon": -7.7475273
+  },
+  "tags": {
+    "alt_name": "Matadoiro Celta Verde",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Matadoiro de Taboada",
+    "name:gl": "Matadoiro de Taboada"
+  }
+},
+{
+  "type": "way",
+  "id": 1569389587,
+  "center": {
+    "lat": 41.3322644,
+    "lon": 2.1227528
+  },
+  "tags": {
+    "access": "private",
+    "email": "info@cgcarnia.com",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Companyia General Càrnia",
+    "name:ca": "Companyia General Càrnia",
+    "office": "company",
+    "shop": "wholesale",
+    "website": "https://carnia.es/",
+    "wheelchair": "yes",
+    "wholesale": "food"
+  }
+},
+{
+  "type": "way",
+  "id": 1569927549,
+  "center": {
+    "lat": 40.1048300,
+    "lon": -87.2454017
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1570974663,
+  "center": {
+    "lat": 9.9935897,
+    "lon": 76.2919715
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1571467879,
+  "center": {
+    "lat": -38.0302417,
+    "lon": -57.7266486
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Infriba SA"
+  }
+},
+{
+  "type": "way",
+  "id": 1572435179,
+  "center": {
+    "lat": -4.8485866,
+    "lon": -40.3509382
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Abatedouro Público de Tamboril",
+    "operator": "Prefeitura Municipal de Tamboril"
+  }
+},
+{
+  "type": "way",
+  "id": 1574235315,
+  "center": {
+    "lat": 48.2948302,
+    "lon": -2.5183562
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Abattoir Kermené",
+    "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2026"
+  }
+},
+{
+  "type": "way",
+  "id": 1574857434,
+  "center": {
+    "lat": 8.5780684,
+    "lon": 126.0974209
+  },
+  "tags": {
+    "description": "basta basurahan",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "BAsahurahan"
+  }
+},
+{
+  "type": "way",
+  "id": 1575749344,
+  "center": {
+    "lat": -27.6587974,
+    "lon": 27.2149545
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse"
+  }
+},
+{
+  "type": "way",
+  "id": 1575749345,
+  "center": {
+    "lat": -27.6590288,
+    "lon": 27.2128590
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "man_made": "works"
+  }
+},
+{
+  "type": "way",
+  "id": 1575896611,
+  "center": {
+    "lat": -20.4811241,
+    "lon": -66.8419439
+  },
+  "tags": {
+    "addr:city": "Uyuni",
+    "addr:street": "Avenida Potosí",
+    "barrier": "wall",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Matadero Municipal",
+    "operator": "Gobierno Autónomo Municipal de Cochabamba",
+    "operator:short": "GAMU",
+    "operator:type": "government",
+    "start_date": "2026-10"
+  }
+},
+{
+  "type": "way",
+  "id": 1576447766,
+  "center": {
+    "lat": 20.9464164,
+    "lon": -101.4194220
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Rastro Municipal"
+  }
+},
+{
+  "type": "way",
+  "id": 1577683334,
+  "center": {
+    "lat": 56.9255674,
+    "lon": 12.3913983
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Guldfågeln Torsåsen",
+    "operator": "Torsåsen Fågelprodukter AB"
+  }
+},
+{
+  "type": "way",
+  "id": 1578426966,
+  "center": {
+    "lat": 41.4951665,
+    "lon": -120.5824869
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1579813870,
+  "center": {
+    "lat": 63.9439981,
+    "lon": -21.0110218
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1580388100,
+  "center": {
+    "lat": -0.5594847,
+    "lon": 37.3306466
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "kutus slaughter house",
+    "opening_hours": "sun - sat 5:00 -  18:00"
+  }
+},
+{
+  "type": "way",
+  "id": 1581410369,
+  "center": {
+    "lat": 18.7834874,
+    "lon": -95.7856172
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Rastro Municipal de Alvarado"
+  }
+},
+{
+  "type": "way",
+  "id": 1581996851,
+  "center": {
+    "lat": 10.3483796,
+    "lon": -66.9887461
+  },
+  "tags": {
+    "addr:street": "Carretera Carrizal - San Diego",
+    "building": "industrial",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "layer": "-1"
+  }
+},
+{
+  "type": "way",
+  "id": 1582770017,
+  "center": {
+    "lat": 33.9351513,
+    "lon": 134.4611776
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1582770020,
+  "center": {
+    "lat": 33.9344954,
+    "lon": 134.4617650
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1583300258,
+  "center": {
+    "lat": 10.4123303,
+    "lon": -73.5879338
+  },
+  "tags": {
+    "addr:city": "Pueblo Bello, Cesar",
+    "addr:street": "Calle 9 # 6A - 98",
+    "building": "yes",
+    "description": "Mercado de y matadero de animales para  el  beneficio Municipal",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Mercado municipal"
+  }
+},
+{
+  "type": "way",
+  "id": 1583758373,
+  "center": {
+    "lat": -26.3834099,
+    "lon": -51.0801723
+  },
+  "tags": {
+    "addr:city": "Porto União",
+    "addr:street": "Rodovia da Amizade - Vereador Renato Timm Marins",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Rossa Indústria e Comércio de Carnes"
+  }
+},
+{
+  "type": "way",
+  "id": 1584951635,
+  "center": {
+    "lat": 53.6692306,
+    "lon": -6.5586849
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Dawn Meats - Slane",
+    "operator": "Dawn Meats",
+    "operator:website": "https://www.dawnmeats.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1590880457,
+  "center": {
+    "lat": 41.9850139,
+    "lon": -5.4522076
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Cárnicas Quintanilla",
+    "phone": "+34 980666512"
+  }
+},
+{
+  "type": "way",
+  "id": 1594489842,
+  "center": {
+    "lat": 20.2347160,
+    "lon": -103.5824014
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Rastro de Zacoalco"
+  }
+},
+{
+  "type": "way",
+  "id": 1594811285,
+  "center": {
+    "lat": 40.0418131,
+    "lon": 38.5056995
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1596063756,
+  "center": {
+    "lat": -51.6708698,
+    "lon": -69.2527338
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1596237621,
+  "center": {
+    "lat": 25.6330355,
+    "lon": -100.0401540
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 1596862008,
+  "center": {
+    "lat": 26.3524903,
+    "lon": 44.2426945
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "مسلخ الشماسية",
+    "operator": "وزارة الزراعة"
   }
 },
 {
@@ -38560,7 +42081,7 @@
     "name": "Frigorífico Aurora Chapecó 2",
     "old_name": "Frigorífico Chapecó",
     "operator": "Cooperativa Central Oeste Catarinense Ltda.",
-    "phone": "+55-49-3361-5500",
+    "phone": "+55 49 3361 5500",
     "product": "pork",
     "type": "multipolygon"
   }
@@ -38684,8 +42205,8 @@
   "type": "relation",
   "id": 10349122,
   "center": {
-    "lat": 5.0097666,
-    "lon": -74.0038612
+    "lat": 5.0097855,
+    "lon": -74.0037973
   },
   "tags": {
     "building": "yes",
@@ -38699,8 +42220,8 @@
   "type": "relation",
   "id": 10349123,
   "center": {
-    "lat": 5.0097666,
-    "lon": -74.0038612
+    "lat": 5.0097855,
+    "lon": -74.0037973
   },
   "tags": {
     "building": "yes",
@@ -38763,7 +42284,7 @@
     "operator": "Cooperativa Central Oeste Catarinense",
     "operator:type": "cooperative",
     "ownership": "private",
-    "phone": "+55-49-3321-3700",
+    "phone": "+55 49 3321 3700",
     "ref": "FACH",
     "type": "multipolygon",
     "website": "https://www.auroraalimentos.com.br/"
@@ -39201,7 +42722,7 @@
   "tags": {
     "industrial": "slaughterhouse",
     "landuse": "industrial",
-    "name": "银安肉类食品加工有限公司",
+    "name": "银安肉类食品加工公司",
     "type": "multipolygon"
   }
 },
@@ -39258,6 +42779,34 @@
     "source:url": "https://maps.lib.utexas.edu/maps/topo/nicaragua/",
     "type": "site",
     "wikidata": "Q139589891"
+  }
+},
+{
+  "type": "relation",
+  "id": 21256473,
+  "center": {
+    "lat": -13.4632439,
+    "lon": -72.1522950
+  },
+  "tags": {
+    "building": "yes",
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "name": "Camal Municipal Anta",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 21627331,
+  "center": {
+    "lat": -16.4457801,
+    "lon": -41.0028512
+  },
+  "tags": {
+    "industrial": "slaughterhouse",
+    "landuse": "industrial",
+    "type": "multipolygon"
   }
 }
 
